@@ -21,7 +21,7 @@ Until the plugin is in the official repository, add this custom repository in Da
 (`/xlsettings` → Experimental → Custom Plugin Repositories), save, then install Nice Title from the plugin installer:
 
 ```
-https://raw.githubusercontent.com/megurte/DalamudCustomRepos/main/NiceTitle.json
+https://raw.githubusercontent.com/megurte/DalamudCustomRepos/main/repo.json
 ```
 
 ## Updating the data
