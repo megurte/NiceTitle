@@ -7,8 +7,9 @@ using WhichMount.ComponentInjector;
 
 namespace NiceTitle.UI;
 
-// Same workaround as Honorific: with fixed font resolution the game rebakes a nameplate's text texture on every
-// text change, which shows as a blank frame. Turning it off and flagging the text nodes keeps changes flicker-free.
+// REMINDER FOR FUTURE!
+// Same trick as Honorific - with fixed font resolution the game rebakes a nameplate's text texture on every
+// text change, which shows as a blank frame. Turning it off and flagging the text nodes keeps changes flicker-free
 public unsafe class NamePlateAntiFlash : IInitializable, IPluginComponent
 {
     private const string NamePlateAddon = "NamePlate";

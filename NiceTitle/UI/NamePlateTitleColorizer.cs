@@ -142,7 +142,7 @@ public unsafe class NamePlateTitleColorizer : IInitializable, IPluginComponent
         text = handler.InfoView.Title.TextValue;
         if (string.IsNullOrEmpty(text) || !_rarityTable.TryGet(text, out var info))
             return false;
-        if (info.Rarity < _configuration.MinimumRarity || info.Rarity == TitleRarity.Common)
+        if (!_configuration.IsShown(info.Rarity))
             return false;
 
         rarity = info.Rarity;

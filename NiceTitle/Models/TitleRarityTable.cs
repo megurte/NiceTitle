@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Globalization;
 using System.Linq;
 using System.Reflection;
 using System.Text.Json;
@@ -23,6 +24,8 @@ public class TitleRarityTable : IInitializable
     public int BakedCount { get; private set; }
     public int MatchedCount { get; private set; }
 
+    private Dictionary<TitleRarity, float> _thresholds = new();
+
     public TitleRarityTable(IDataManager dataManager, IPluginLog log)
     {
         _dataManager = dataManager;
@@ -33,6 +36,7 @@ public class TitleRarityTable : IInitializable
     {
         var baked = LoadBaked();
         Generated = baked.Generated;
+        _thresholds = baked.Thresholds;
         BakedCount = baked.Titles.Count;
         var byTitleId = MatchToSheet(baked.Titles);
         MatchedCount = byTitleId.Count;
@@ -44,6 +48,19 @@ public class TitleRarityTable : IInitializable
     {
         return _byText.TryGetValue(titleText, out info);
     }
+
+    public string OwnershipLabel(TitleRarity rarity)
+    {
+        if (rarity == TitleRarity.Common)
+            return _thresholds.TryGetValue(TitleRarity.Rare, out var rare) ? $">= {Percent(rare)}" : string.Empty;
+        if (!_thresholds.TryGetValue(rarity, out var upper))
+            return string.Empty;
+        if (rarity == TitleRarity.Ultimate || !_thresholds.TryGetValue(rarity + 1, out var lower))
+            return $"< {Percent(upper)}";
+        return $"{Percent(lower)}–{Percent(upper)}";
+    }
+
+    private static string Percent(float value) => $"{value.ToString("0.#", CultureInfo.InvariantCulture)}%";
 
     private static BakedTitles LoadBaked()
     {

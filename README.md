@@ -4,9 +4,9 @@ Dalamud plugin for Final Fantasy XIV that colors titles on player nameplates by 
 
 | Tier | Owned by | Look |
 |---|---|---|
-| Common | 30% or more | unchanged |
-| Rare | under 30% | blue |
-| Epic | under 10% | purple |
+| Common | 40% or more | unchanged |
+| Rare | under 40% | blue |
+| Epic | under 20% | purple |
 | Legendary | under 4% | gold |
 | Ultimate | under 1.2% | rainbow shimmer |
 

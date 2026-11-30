@@ -1,6 +1,12 @@
 {
  "generated": "2026-12-01",
  "source": "https://ffxivcollect.com/api/titles",
+ "thresholds": {
+  "Ultimate": 1.2,
+  "Legendary": 4.0,
+  "Epic": 20.0,
+  "Rare": 40.0
+ },
  "titles": [
   {
    "id": 1,
@@ -21,7 +27,7 @@
    "name": "Coeurlfist…",
    "femaleName": "Coeurlfist…",
    "owned": 16.5,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 4,
@@ -77,7 +83,7 @@
    "name": "Honest Gillionaire…",
    "femaleName": "Honest Gillionaire…",
    "owned": 11.2,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 12,
@@ -308,7 +314,7 @@
    "name": "…The Assimilator",
    "femaleName": "…The Assimilator",
    "owned": 31.3,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 45,
@@ -637,7 +643,7 @@
    "name": "Flamelord…",
    "femaleName": "Flamelady…",
    "owned": 39.7,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 92,
@@ -742,14 +748,14 @@
    "name": "…Green Eyes",
    "femaleName": "…Green Eyes",
    "owned": 18.1,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 107,
    "name": "…The Strategist",
    "femaleName": "…The Strategist",
    "owned": 17.8,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 108,
@@ -791,14 +797,14 @@
    "name": "Storm Howler…",
    "femaleName": "Storm Howler…",
    "owned": 39.8,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 114,
    "name": "Storm Growler…",
    "femaleName": "Storm Growler…",
    "owned": 34.1,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 115,
@@ -819,7 +825,7 @@
    "name": "Storm Chaser…",
    "femaleName": "Storm Chaser…",
    "owned": 14.7,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 118,
@@ -833,7 +839,7 @@
    "name": "Naago's Partner…",
    "femaleName": "Naago's Partner…",
    "owned": 11.5,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 120,
@@ -854,14 +860,14 @@
    "name": "Serpent Puppy…",
    "femaleName": "Serpent Puppy…",
    "owned": 36.3,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 123,
    "name": "Serpent Howler…",
    "femaleName": "Serpent Howler…",
    "owned": 33.9,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 124,
@@ -882,21 +888,21 @@
    "name": "Serpent Stalker…",
    "femaleName": "Serpent Stalker…",
    "owned": 16.3,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 127,
    "name": "Serpent Chaser…",
    "femaleName": "Serpent Chaser…",
    "owned": 11.7,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 128,
    "name": "Deep Canal Raider…",
    "femaleName": "Deep Canal Raider…",
    "owned": 39.6,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 129,
@@ -917,21 +923,21 @@
    "name": "Crimson Explorer…",
    "femaleName": "Crimson Explorer…",
    "owned": 14.9,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 132,
    "name": "Flame Puppy…",
    "femaleName": "Flame Puppy…",
    "owned": 35.7,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 133,
    "name": "Flame Howler…",
    "femaleName": "Flame Howler…",
    "owned": 33.4,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 134,
@@ -952,14 +958,14 @@
    "name": "Flame Stalker…",
    "femaleName": "Flame Stalker…",
    "owned": 16.2,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 137,
    "name": "Flame Chaser…",
    "femaleName": "Flame Chaser…",
    "owned": 11.5,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 138,
@@ -1015,14 +1021,14 @@
    "name": "Brother of Ash…",
    "femaleName": "Sister of Ash…",
    "owned": 33.1,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 146,
    "name": "Sylph-Friend…",
    "femaleName": "Sylph-Friend…",
    "owned": 32.9,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 147,
@@ -1036,14 +1042,14 @@
    "name": "789th Order Champion…",
    "femaleName": "789th Order Champion…",
    "owned": 31.6,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 149,
    "name": "Novv Clutchmate…",
    "femaleName": "Novv Clutchmate…",
    "owned": 30.7,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 150,
@@ -1057,14 +1063,14 @@
    "name": "…The Meat Shield",
    "femaleName": "…The Meat Shield",
    "owned": 30.8,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 152,
    "name": "…The Meat Axe",
    "femaleName": "…The Meat Axe",
    "owned": 31.1,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 153,
@@ -1085,7 +1091,7 @@
    "name": "Frontline Forerunner…",
    "femaleName": "Frontline Forerunner…",
    "owned": 15.9,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 156,
@@ -1113,7 +1119,7 @@
    "name": "Drone Sniper…",
    "femaleName": "Drone Sniper…",
    "owned": 39.6,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 160,
@@ -1127,21 +1133,21 @@
    "name": "Hunter for Hire…",
    "femaleName": "Hunter for Hire…",
    "owned": 18.1,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 162,
    "name": "Seeker of Fortune…",
    "femaleName": "Seeker of Fortune…",
    "owned": 18.0,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 163,
    "name": "Seasoned Tracker…",
    "femaleName": "Seasoned Tracker…",
    "owned": 15.7,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 164,
@@ -1155,21 +1161,21 @@
    "name": "Soldier of Fortune…",
    "femaleName": "Soldier of Fortune…",
    "owned": 36.9,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 166,
    "name": "…Captain of the Hunt",
    "femaleName": "…Captain of the Hunt",
    "owned": 11.3,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 167,
    "name": "Rafflesia Reaper…",
    "femaleName": "Rafflesia Reaper…",
    "owned": 30.2,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 168,
@@ -1190,14 +1196,14 @@
    "name": "…Domitor",
    "femaleName": "…Domitrix",
    "owned": 30.2,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 171,
    "name": "The Disassembler…",
    "femaleName": "The Disassembler…",
    "owned": 16.9,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 172,
@@ -1232,7 +1238,7 @@
    "name": "Ehcatl Blackguard…",
    "femaleName": "Ehcatl Blackguard…",
    "owned": 32.4,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 177,
@@ -1274,7 +1280,7 @@
    "name": "…The Shadow",
    "femaleName": "…The Shadow",
    "owned": 19.7,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 183,
@@ -1323,7 +1329,7 @@
    "name": "Slaughterhouse…",
    "femaleName": "Slaughterhouse…",
    "owned": 11.1,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 190,
@@ -1379,7 +1385,7 @@
    "name": "Chocobo Breeder…",
    "femaleName": "Chocobo Breeder…",
    "owned": 19.2,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 198,
@@ -1456,7 +1462,7 @@
    "name": "…The Fungah",
    "femaleName": "…The Fungah",
    "owned": 12.7,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 209,
@@ -1701,7 +1707,7 @@
    "name": "Canal Dweller…",
    "femaleName": "Canal Dweller…",
    "owned": 12.0,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 245,
@@ -1743,14 +1749,14 @@
    "name": "Amasser of Masterpieces…",
    "femaleName": "Amasser of Masterpieces…",
    "owned": 15.2,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 252,
    "name": "Business Associate…",
    "femaleName": "Business Associate…",
    "owned": 13.4,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 253,
@@ -1904,7 +1910,7 @@
    "name": "Sundrop Dancer…",
    "femaleName": "Sundrop Dancer…",
    "owned": 37.0,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 275,
@@ -1918,14 +1924,14 @@
    "name": "Veteran Explorer…",
    "femaleName": "Veteran Explorer…",
    "owned": 18.1,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 277,
    "name": "Special Advisor…",
    "femaleName": "Special Advisor…",
    "owned": 36.7,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 278,
@@ -2002,7 +2008,7 @@
    "name": "Carrier of the Kettle…",
    "femaleName": "Carrier of the Kettle…",
    "owned": 16.2,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 289,
@@ -2023,7 +2029,7 @@
    "name": "…The Newmind",
    "femaleName": "…The Newmind",
    "owned": 39.6,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 292,
@@ -2044,7 +2050,7 @@
    "name": "Polis Dweller…",
    "femaleName": "Polis Dweller…",
    "owned": 13.1,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 295,
@@ -2226,7 +2232,7 @@
    "name": "…Lightbringer",
    "femaleName": "…Lightbringer",
    "owned": 17.0,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 321,
@@ -2254,105 +2260,105 @@
    "name": "Corpse Dancer…",
    "femaleName": "Corpse Dancer…",
    "owned": 39.3,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 325,
    "name": "Makai Master…",
    "femaleName": "Makai Master…",
    "owned": 11.8,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 326,
    "name": "Garo…",
    "femaleName": "Garo…",
    "owned": 16.3,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 327,
    "name": "Makai Monk…",
    "femaleName": "Makai Monk…",
    "owned": 15.3,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 328,
    "name": "Barago…",
    "femaleName": "Barago…",
    "owned": 15.5,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 329,
    "name": "Dan…",
    "femaleName": "Dan…",
    "owned": 16.2,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 330,
    "name": "Makai Bard…",
    "femaleName": "Makai Bard…",
    "owned": 16.6,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 331,
    "name": "Makai Black Mage…",
    "femaleName": "Makai Black Mage…",
    "owned": 15.3,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 332,
    "name": "Makai White Mage…",
    "femaleName": "Makai White Mage…",
    "owned": 17.7,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 333,
    "name": "Zero…",
    "femaleName": "Zero…",
    "owned": 15.7,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 334,
    "name": "Makai Summoner…",
    "femaleName": "Makai Summoner…",
    "owned": 15.4,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 335,
    "name": "Makai Scholar…",
    "femaleName": "Makai Scholar…",
    "owned": 15.3,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 336,
    "name": "Kiba…",
    "femaleName": "Kiba…",
    "owned": 15.3,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 337,
    "name": "Makai Machinist…",
    "femaleName": "Makai Machinist…",
    "owned": 16.4,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 338,
    "name": "Makai Astrologian…",
    "femaleName": "Makai Astrologian…",
    "owned": 15.1,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 339,
@@ -2380,7 +2386,7 @@
    "name": "…Of the Holy Body",
    "femaleName": "…Of the Holy Body",
    "owned": 34.0,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 343,
@@ -2401,7 +2407,7 @@
    "name": "Mortal Fist…",
    "femaleName": "Mortal Fist…",
    "owned": 33.1,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 346,
@@ -2436,7 +2442,7 @@
    "name": "Zhloe's Best Friend…",
    "femaleName": "Zhloe's Best Friend…",
    "owned": 14.8,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 351,
@@ -2681,7 +2687,7 @@
    "name": "Heavenly Gate Crasher…",
    "femaleName": "Heavenly Gate Crasher…",
    "owned": 13.8,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 386,
@@ -2716,14 +2722,14 @@
    "name": "Kurenai's Best Friend…",
    "femaleName": "Kurenai's Best Friend…",
    "owned": 39.4,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 391,
    "name": "Kurenai's Partner…",
    "femaleName": "Kurenai's Partner…",
    "owned": 10.0,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 392,
@@ -2751,21 +2757,21 @@
    "name": "Eorzean Ninja Warrior…",
    "femaleName": "Eorzean Ninja Warrior…",
    "owned": 14.0,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 396,
    "name": "Calamatologist…",
    "femaleName": "Calamatologist…",
    "owned": 12.9,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 397,
    "name": "…The Ultimate Legend",
    "femaleName": "…The Ultimate Legend",
    "owned": 13.5,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 398,
@@ -2821,7 +2827,7 @@
    "name": "…The Devout",
    "femaleName": "…The Devout",
    "owned": 12.6,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 406,
@@ -2863,14 +2869,14 @@
    "name": "Little Piggy…",
    "femaleName": "Little Piggy…",
    "owned": 39.3,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 412,
    "name": "Tough Customer…",
    "femaleName": "Tough Customer…",
    "owned": 10.1,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 413,
@@ -2919,7 +2925,7 @@
    "name": "…Kageyama Killer",
    "femaleName": "…Kageyama Killer",
    "owned": 31.5,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 420,
@@ -2940,7 +2946,7 @@
    "name": "Soul of War…",
    "femaleName": "Soul of War…",
    "owned": 36.6,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 423,
@@ -3024,14 +3030,14 @@
    "name": "Living Memory…",
    "femaleName": "Living Memory…",
    "owned": 36.2,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 435,
    "name": "Bulwark between Worlds…",
    "femaleName": "Bulwark between Worlds…",
    "owned": 31.0,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 436,
@@ -3045,28 +3051,28 @@
    "name": "Worldcleaver…",
    "femaleName": "Worldcleaver…",
    "owned": 31.4,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 438,
    "name": "Bolt from the Black…",
    "femaleName": "Bolt from the Black…",
    "owned": 30.1,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 439,
    "name": "…The Song upon the Wind",
    "femaleName": "…The Song upon the Wind",
    "owned": 30.4,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 440,
    "name": "Firstblessed…",
    "femaleName": "Firstblessed…",
    "owned": 33.0,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 441,
@@ -3080,7 +3086,7 @@
    "name": "Farcaller…",
    "femaleName": "Farcaller…",
    "owned": 33.4,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 443,
@@ -3101,14 +3107,14 @@
    "name": "…The Boundless Dark",
    "femaleName": "…The Boundless Dark",
    "owned": 35.0,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 446,
    "name": "…The Shot Heard Across Worlds",
    "femaleName": "…The Shot Heard Across Worlds",
    "owned": 30.2,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 447,
@@ -3122,7 +3128,7 @@
    "name": "Dualistic Duelist…",
    "femaleName": "Dualistic Duelist…",
    "owned": 33.2,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 449,
@@ -3136,35 +3142,35 @@
    "name": "Wandering Vanguard…",
    "femaleName": "Wandering Vanguard…",
    "owned": 33.4,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 451,
    "name": "Riftdancer…",
    "femaleName": "Riftdancer…",
    "owned": 32.8,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 452,
    "name": "Otherworld Smith…",
    "femaleName": "Otherworld Smith…",
    "owned": 30.5,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 453,
    "name": "Otherworld Artisan…",
    "femaleName": "Otherworld Artisan…",
    "owned": 31.5,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 454,
    "name": "Otherworld Apothecary…",
    "femaleName": "Otherworld Apothecary…",
    "owned": 30.7,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 455,
@@ -3192,7 +3198,7 @@
    "name": "Trusted Friend…",
    "femaleName": "Trusted Friend…",
    "owned": 15.2,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 459,
@@ -3290,7 +3296,7 @@
    "name": "Honeybee…",
    "femaleName": "Honeybee…",
    "owned": 12.9,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 479,
@@ -3304,7 +3310,7 @@
    "name": "…The Perfect Legend",
    "femaleName": "…The Perfect Legend",
    "owned": 10.0,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 481,
@@ -3591,7 +3597,7 @@
    "name": "Ronkan Historian…",
    "femaleName": "Ronkan Historian…",
    "owned": 36.6,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 522,
@@ -3724,7 +3730,7 @@
    "name": "Skirmisher…",
    "femaleName": "Skirmisher…",
    "owned": 19.0,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 541,
@@ -4011,7 +4017,7 @@
    "name": "Charlemend's Angel…",
    "femaleName": "Charlemend's Angel…",
    "owned": 34.0,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 582,
@@ -4088,21 +4094,21 @@
    "name": "Queen's Elect…",
    "femaleName": "Queen's Elect…",
    "owned": 38.4,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 593,
    "name": "At War's Horizon…",
    "femaleName": "At War's Horizon…",
    "owned": 30.1,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 594,
    "name": "At Magic's Horizon…",
    "femaleName": "At Magic's Horizon…",
    "owned": 33.4,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 595,
@@ -4207,7 +4213,7 @@
    "name": "Erudite Seeker…",
    "femaleName": "Erudite Seeker…",
    "owned": 32.9,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 610,
@@ -4221,7 +4227,7 @@
    "name": "Honorary Academic…",
    "femaleName": "Honorary Academic…",
    "owned": 19.8,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 612,
@@ -4312,7 +4318,7 @@
    "name": "Bronze Bearer…",
    "femaleName": "Bronze Bearer…",
    "owned": 13.9,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 625,
@@ -4417,42 +4423,42 @@
    "name": "Makai Samurai…",
    "femaleName": "Makai Samurai…",
    "owned": 12.8,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 640,
    "name": "Makai Red Mage…",
    "femaleName": "Makai Red Mage…",
    "owned": 12.9,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 641,
    "name": "Makai Gunbreaker…",
    "femaleName": "Makai Gunbreaker…",
    "owned": 12.5,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 642,
    "name": "Makai Dancer…",
    "femaleName": "Makai Dancer…",
    "owned": 13.8,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 643,
    "name": "Makai Reaper…",
    "femaleName": "Makai Reaper…",
    "owned": 13.6,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 644,
    "name": "Makai Sage…",
    "femaleName": "Makai Sage…",
    "owned": 14.0,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 645,
@@ -4473,7 +4479,7 @@
    "name": "Cieldalaes Connoisseur…",
    "femaleName": "Cieldalaes Connoisseur…",
    "owned": 18.9,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 648,
@@ -4529,14 +4535,14 @@
    "name": "Barista at the End of the Universe…",
    "femaleName": "Barista at the End of the Universe…",
    "owned": 37.3,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 656,
    "name": "Sultana's Shadow…",
    "femaleName": "Sultana's Shadow…",
    "owned": 18.9,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 657,
@@ -4557,7 +4563,7 @@
    "name": "Leaf Whisperer…",
    "femaleName": "Leaf Whisperer…",
    "owned": 33.9,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 660,
@@ -4606,7 +4612,7 @@
    "name": "Dreaming Worker…",
    "femaleName": "Dreaming Worker…",
    "owned": 33.8,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 667,
@@ -4690,7 +4696,7 @@
    "name": "Wolf of Easy Street…",
    "femaleName": "Wolf of Easy Street…",
    "owned": 16.7,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 679,
@@ -4809,7 +4815,7 @@
    "name": "Reincarnator…",
    "femaleName": "Reincarnator…",
    "owned": 13.1,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 696,
@@ -4823,7 +4829,7 @@
    "name": "Sparrow's Harmony…",
    "femaleName": "Sparrow's Harmony…",
    "owned": 11.2,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 698,
@@ -5012,21 +5018,21 @@
    "name": "…The First's Foremost",
    "femaleName": "…The First's Foremost",
    "owned": 11.0,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 725,
    "name": "Arbiter of War…",
    "femaleName": "Arbiter of War…",
    "owned": 16.8,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 726,
    "name": "Arbiter of Magic…",
    "femaleName": "Arbiter of Magic…",
    "owned": 18.5,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 727,
@@ -5103,35 +5109,35 @@
    "name": "…Of Countless Alloys",
    "femaleName": "…Of Countless Alloys",
    "owned": 14.5,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 738,
    "name": "…Of Countless Crafts",
    "femaleName": "…Of Countless Crafts",
    "owned": 14.7,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 739,
    "name": "…Of Countless Concoctions",
    "femaleName": "…Of Countless Concoctions",
    "owned": 14.6,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 740,
    "name": "…Of Countless Treasures",
    "femaleName": "…Of Countless Treasures",
    "owned": 19.6,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 741,
    "name": "…Of Countless Catches",
    "femaleName": "…Of Countless Catches",
    "owned": 13.8,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 742,
@@ -5194,7 +5200,7 @@
    "name": "…Of the Brotherhood",
    "femaleName": "…Of the Brotherhood",
    "owned": 17.1,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 751,
@@ -5208,7 +5214,7 @@
    "name": "Practically Pelupelu…",
    "femaleName": "Practically Pelupelu…",
    "owned": 19.8,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 753,
@@ -5285,7 +5291,7 @@
    "name": "Tracklayer…",
    "femaleName": "Tracklayer…",
    "owned": 18.4,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 764,
@@ -5299,14 +5305,14 @@
    "name": "…Of Neon Horizons",
    "femaleName": "…Of Neon Horizons",
    "owned": 37.4,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 766,
    "name": "Sweet Justice…",
    "femaleName": "Sweet Justice…",
    "owned": 12.6,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 767,
@@ -5348,14 +5354,14 @@
    "name": "…Of the Shining Scale",
    "femaleName": "…Of the Shining Scale",
    "owned": 13.9,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 773,
    "name": "Seeker of Eternity…",
    "femaleName": "Seeker of Eternity…",
    "owned": 32.6,
-   "rarity": "Common"
+   "rarity": "Rare"
   },
   {
    "id": 774,
@@ -5586,14 +5592,14 @@
    "name": "…Of High Spirits",
    "femaleName": "…Of High Spirits",
    "owned": 11.7,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 807,
    "name": "…Of Neon Nights",
    "femaleName": "…Of Neon Nights",
    "owned": 18.1,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 808,
@@ -5621,7 +5627,7 @@
    "name": "Devoted Pilgrim…",
    "femaleName": "Devoted Pilgrim…",
    "owned": 15.0,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 812,
@@ -5936,7 +5942,7 @@
    "name": "Trailblazer…",
    "femaleName": "Trailblazer…",
    "owned": 18.7,
-   "rarity": "Rare"
+   "rarity": "Epic"
   },
   {
    "id": 857,

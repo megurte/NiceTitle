@@ -21,8 +21,8 @@ OUTPUT = pathlib.Path(__file__).resolve().parent.parent / "NiceTitle" / "Resourc
 THRESHOLDS = [
     ("Ultimate", 1.2),
     ("Legendary", 4.0),
-    ("Epic", 10.0),
-    ("Rare", 30.0),
+    ("Epic", 20.0),
+    ("Rare", 40.0),
 ]
 
 
@@ -86,6 +86,7 @@ def main():
     payload = {
         "generated": datetime.date.today().isoformat(),
         "source": API_URL,
+        "thresholds": {name: limit for name, limit in THRESHOLDS},
         "titles": titles,
     }
     OUTPUT.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

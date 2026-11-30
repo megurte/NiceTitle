@@ -43,10 +43,8 @@ public class TitleStyler
     private static TitleLook Solid(string text, TitleRarity rarity)
     {
         var style = RarityPalette.Of(rarity);
-        return new TitleLook(
-            Colored(LeftQuote, style.Text, style.Edge),
-            Colored(text, style.Text, style.Edge),
-            Colored(RightQuote, style.Text, style.Edge));
+        return new TitleLook(Colored(LeftQuote, style.Text, style.Edge), Colored(text, style.Text, style.Edge),
+                             Colored(RightQuote, style.Text, style.Edge));
     }
 
     private static TitleLook Rainbow(string text, float phase)
@@ -66,10 +64,8 @@ public class TitleStyler
         }
 
         builder.PopEdgeColor();
-        return new TitleLook(
-            Colored(LeftQuote, RainbowColor(-1, phase), edge),
-            SeString.Parse(builder.ToArray()),
-            Colored(RightQuote, RainbowColor(index, phase), edge));
+        return new TitleLook(Colored(LeftQuote, RainbowColor(-1, phase), edge), SeString.Parse(builder.ToArray()),
+                             Colored(RightQuote, RainbowColor(index, phase), edge));
     }
 
     private static SeString Colored(string text, Vector4 color, Vector4 edge)
