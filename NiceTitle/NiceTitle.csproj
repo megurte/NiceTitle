@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Version>0.1.0.0</Version>
+    <Description>Colors other players' titles by how rare they are</Description>
+    <PackageProjectUrl>https://github.com/megurte/NiceTitle</PackageProjectUrl>
+    <PackageLicenseExpression>AGPL-3.0-or-later</PackageLicenseExpression>
+    <IsPackable>false</IsPackable>
+    <RootNamespace>NiceTitle</RootNamespace>
+    <!-- fields with these warns are assigned via reflection by the DI container -->
+    <NoWarn>$(NoWarn);CS8618;CS0649;CS0169</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\titles.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DalamudInjector\DalamudInjector\DalamudInjector.csproj" />
+  </ItemGroup>
+</Project>

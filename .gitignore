@@ -1,0 +1,10 @@
+.vs/
+.idea/
+obj/
+bin/
+*.user
+packages/
+NiceTitle/Properties/launchSettings.json
+CLAUDE.md
+Tools/__pycache__/
+Tools/*.raw.json

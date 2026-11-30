@@ -1,0 +1,6201 @@
+{
+ "generated": "2026-12-01",
+ "source": "https://ffxivcollect.com/api/titles",
+ "titles": [
+  {
+   "id": 1,
+   "name": "…The Insatiable",
+   "femaleName": "…The Insatiable",
+   "owned": 9.1,
+   "rarity": "Epic"
+  },
+  {
+   "id": 2,
+   "name": "…The True",
+   "femaleName": "…The True",
+   "owned": 26.4,
+   "rarity": "Rare"
+  },
+  {
+   "id": 3,
+   "name": "Coeurlfist…",
+   "femaleName": "Coeurlfist…",
+   "owned": 16.5,
+   "rarity": "Rare"
+  },
+  {
+   "id": 4,
+   "name": "Ironeater…",
+   "femaleName": "Ironeater…",
+   "owned": 22.1,
+   "rarity": "Rare"
+  },
+  {
+   "id": 5,
+   "name": "…Of the Vengeful Lance",
+   "femaleName": "…Of the Vengeful Lance",
+   "owned": 25.2,
+   "rarity": "Rare"
+  },
+  {
+   "id": 6,
+   "name": "…The Godsbow",
+   "femaleName": "…The Godsbow",
+   "owned": 22.3,
+   "rarity": "Rare"
+  },
+  {
+   "id": 7,
+   "name": "…The White",
+   "femaleName": "…The White",
+   "owned": 25.4,
+   "rarity": "Rare"
+  },
+  {
+   "id": 8,
+   "name": "Starcaller…",
+   "femaleName": "Starcaller…",
+   "owned": 21.6,
+   "rarity": "Rare"
+  },
+  {
+   "id": 9,
+   "name": "…The Exterminator",
+   "femaleName": "…The Exterminator",
+   "owned": 71.0,
+   "rarity": "Common"
+  },
+  {
+   "id": 10,
+   "name": "Notorious Monster Hunter…",
+   "femaleName": "Notorious Monster Hunter…",
+   "owned": 0.6,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 11,
+   "name": "Honest Gillionaire…",
+   "femaleName": "Honest Gillionaire…",
+   "owned": 11.2,
+   "rarity": "Rare"
+  },
+  {
+   "id": 12,
+   "name": "Ruthless Gillionaire…",
+   "femaleName": "Ruthless Gillionaire…",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 13,
+   "name": "Warmonger…",
+   "femaleName": "Warmonger…",
+   "owned": 51.5,
+   "rarity": "Common"
+  },
+  {
+   "id": 14,
+   "name": "Archmage…",
+   "femaleName": "Archmage…",
+   "owned": 58.4,
+   "rarity": "Common"
+  },
+  {
+   "id": 15,
+   "name": "…Builder of the Realm",
+   "femaleName": "…Builder of the Realm",
+   "owned": 61.0,
+   "rarity": "Common"
+  },
+  {
+   "id": 16,
+   "name": "…Provider of the Realm",
+   "femaleName": "…Provider of the Realm",
+   "owned": 64.9,
+   "rarity": "Common"
+  },
+  {
+   "id": 17,
+   "name": "…Of the Golden Saw",
+   "femaleName": "…Of the Golden Saw",
+   "owned": 4.6,
+   "rarity": "Epic"
+  },
+  {
+   "id": 18,
+   "name": "…Of the Golden Anvil",
+   "femaleName": "…Of the Golden Anvil",
+   "owned": 7.0,
+   "rarity": "Epic"
+  },
+  {
+   "id": 19,
+   "name": "…Of the Golden Hammer",
+   "femaleName": "…Of the Golden Hammer",
+   "owned": 5.9,
+   "rarity": "Epic"
+  },
+  {
+   "id": 20,
+   "name": "…Of the Golden Leaf",
+   "femaleName": "…Of the Golden Leaf",
+   "owned": 4.5,
+   "rarity": "Epic"
+  },
+  {
+   "id": 21,
+   "name": "…Of the Golden Hide",
+   "femaleName": "…Of the Golden Hide",
+   "owned": 2.7,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 22,
+   "name": "…Of the Golden Needle",
+   "femaleName": "…Of the Golden Needle",
+   "owned": 2.7,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 23,
+   "name": "…Of the Golden Lead",
+   "femaleName": "…Of the Golden Lead",
+   "owned": 4.0,
+   "rarity": "Epic"
+  },
+  {
+   "id": 24,
+   "name": "…Of the Golden Ladle",
+   "femaleName": "…Of the Golden Ladle",
+   "owned": 3.2,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 25,
+   "name": "Meadowbreaker…",
+   "femaleName": "Meadowbreaker…",
+   "owned": 2.7,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 26,
+   "name": "Forestbreaker…",
+   "femaleName": "Forestbreaker…",
+   "owned": 2.5,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 27,
+   "name": "Desertbreaker…",
+   "femaleName": "Desertbreaker…",
+   "owned": 3.9,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 28,
+   "name": "…Of the Meadow Mines",
+   "femaleName": "…Of the Meadow Mines",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 29,
+   "name": "…Of the Forest Mines",
+   "femaleName": "…Of the Forest Mines",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 30,
+   "name": "…Of the Desert Mines",
+   "femaleName": "…Of the Desert Mines",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 31,
+   "name": "Meadowreaper…",
+   "femaleName": "Meadowreaper…",
+   "owned": 2.6,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 32,
+   "name": "Forestreaper…",
+   "femaleName": "Forestreaper…",
+   "owned": 2.8,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 33,
+   "name": "Desertreaper…",
+   "femaleName": "Desertreaper…",
+   "owned": 2.2,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 34,
+   "name": "…Of the Meadow Grasses",
+   "femaleName": "…Of the Meadow Grasses",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 35,
+   "name": "…Of the Forest Grasses",
+   "femaleName": "…Of the Forest Grasses",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 36,
+   "name": "…Of the Desert Grasses",
+   "femaleName": "…Of the Desert Grasses",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 37,
+   "name": "Meadowcaster…",
+   "femaleName": "Meadowcaster…",
+   "owned": 2.8,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 38,
+   "name": "Forestcaster…",
+   "femaleName": "Forestcaster…",
+   "owned": 2.3,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 39,
+   "name": "Desertcaster…",
+   "femaleName": "Desertcaster…",
+   "owned": 2.3,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 40,
+   "name": "…Of the Meadow Pools",
+   "femaleName": "…Of the Meadow Pools",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 41,
+   "name": "…Of the Forest Pools",
+   "femaleName": "…Of the Forest Pools",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 42,
+   "name": "…Of the Desert Pools",
+   "femaleName": "…Of the Desert Pools",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 43,
+   "name": "…Carrier of the Cauldron",
+   "femaleName": "…Carrier of the Cauldron",
+   "owned": 24.0,
+   "rarity": "Rare"
+  },
+  {
+   "id": 44,
+   "name": "…The Assimilator",
+   "femaleName": "…The Assimilator",
+   "owned": 31.3,
+   "rarity": "Common"
+  },
+  {
+   "id": 45,
+   "name": "…Seeker of Blood",
+   "femaleName": "…Seeker of Blood",
+   "owned": 57.0,
+   "rarity": "Common"
+  },
+  {
+   "id": 46,
+   "name": "…Seeker of Truth",
+   "femaleName": "…Seeker of Truth",
+   "owned": 63.9,
+   "rarity": "Common"
+  },
+  {
+   "id": 47,
+   "name": "…Seeker of Skill",
+   "femaleName": "…Seeker of Skill",
+   "owned": 49.6,
+   "rarity": "Common"
+  },
+  {
+   "id": 48,
+   "name": "…Seeker of Bounty",
+   "femaleName": "…Seeker of Bounty",
+   "owned": 58.8,
+   "rarity": "Common"
+  },
+  {
+   "id": 49,
+   "name": "Sidestepper…",
+   "femaleName": "Sidestepper…",
+   "owned": 0.5,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 50,
+   "name": "Lord Protector…",
+   "femaleName": "Lady Protector…",
+   "owned": 4.8,
+   "rarity": "Epic"
+  },
+  {
+   "id": 51,
+   "name": "Lord Creator…",
+   "femaleName": "Lady Creator…",
+   "owned": 27.8,
+   "rarity": "Rare"
+  },
+  {
+   "id": 52,
+   "name": "Peacemaker…",
+   "femaleName": "Peacemaker…",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 53,
+   "name": "…The Last Resort",
+   "femaleName": "…The Last Resort",
+   "owned": 28.6,
+   "rarity": "Rare"
+  },
+  {
+   "id": 54,
+   "name": "…The Sword of La Noscea",
+   "femaleName": "…The Sword of La Noscea",
+   "owned": 0.2,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 55,
+   "name": "…The Sword of the Shroud",
+   "femaleName": "…The Sword of the Shroud",
+   "owned": 0.2,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 56,
+   "name": "…The Sword of Thanalan",
+   "femaleName": "…The Sword of Thanalan",
+   "owned": 0.2,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 57,
+   "name": "…The Sword of Eorzea",
+   "femaleName": "…The Sword of Eorzea",
+   "owned": 0.2,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 58,
+   "name": "…The Shield of La Noscea",
+   "femaleName": "…The Shield of La Noscea",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 59,
+   "name": "…The Shield of the Shroud",
+   "femaleName": "…The Shield of the Shroud",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 60,
+   "name": "…The Shield of Thanalan",
+   "femaleName": "…The Shield of Thanalan",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 61,
+   "name": "…The Shield of Eorzea",
+   "femaleName": "…The Shield of Eorzea",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 62,
+   "name": "Brother of the Broken Blade…",
+   "femaleName": "Sister of the Broken Blade…",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 63,
+   "name": "…The Warden's Wall",
+   "femaleName": "…The Warden's Wall",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 64,
+   "name": "Bearer of the Horn…",
+   "femaleName": "Bearer of the Horn…",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 65,
+   "name": "…The Uncommitted",
+   "femaleName": "…The Uncommitted",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 66,
+   "name": "…The Professional",
+   "femaleName": "…The Professional",
+   "owned": 45.3,
+   "rarity": "Common"
+  },
+  {
+   "id": 67,
+   "name": "Inquisitor…",
+   "femaleName": "Inquisitor…",
+   "owned": 0.5,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 68,
+   "name": "Divine Crusher…",
+   "femaleName": "Divine Crusher…",
+   "owned": 0.5,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 69,
+   "name": "Stonesplitter…",
+   "femaleName": "Stonesplitter…",
+   "owned": 0.5,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 70,
+   "name": "…A Kobold's Worst Nightmare",
+   "femaleName": "…A Kobold's Worst Nightmare",
+   "owned": 0.5,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 71,
+   "name": "…An Ixal's Worst Nightmare",
+   "femaleName": "…An Ixal's Worst Nightmare",
+   "owned": 0.5,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 72,
+   "name": "…An Amalj'aa's Worst Nightmare",
+   "femaleName": "…An Amalj'aa's Worst Nightmare",
+   "owned": 0.5,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 73,
+   "name": "…The Guardian of Aleport",
+   "femaleName": "…The Guardian of Aleport",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 74,
+   "name": "…The Guardian of Hyrstmill",
+   "femaleName": "…The Guardian of Hyrstmill",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 75,
+   "name": "…The Guardian of the Golden Bazaar",
+   "femaleName": "…The Guardian of the Golden Bazaar",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 76,
+   "name": "…The Wind of Aleport",
+   "femaleName": "…The Wind of Aleport",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 77,
+   "name": "…The Wind of Hyrstmill",
+   "femaleName": "…The Wind of Hyrstmill",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 78,
+   "name": "…The Wind of the Golden Bazaar",
+   "femaleName": "…The Wind of the Golden Bazaar",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 79,
+   "name": "…The Hand of Aleport",
+   "femaleName": "…The Hand of Aleport",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 80,
+   "name": "…The Hand of Hyrstmill",
+   "femaleName": "…The Hand of Hyrstmill",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 81,
+   "name": "…The Hand of the Golden Bazaar",
+   "femaleName": "…The Hand of the Golden Bazaar",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 82,
+   "name": "Wild Thing…",
+   "femaleName": "Wild Thing…",
+   "owned": 0.6,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 83,
+   "name": "…The Winter Wyrm",
+   "femaleName": "…The Winter Wyrm",
+   "owned": 0.4,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 84,
+   "name": "Messenger of Love…",
+   "femaleName": "Messenger of Love…",
+   "owned": 0.3,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 85,
+   "name": "Royal Seneschal…",
+   "femaleName": "Princess for a Day…",
+   "owned": 0.6,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 86,
+   "name": "Dreamseeker…",
+   "femaleName": "Dreamseeker…",
+   "owned": 0.4,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 87,
+   "name": "Cascadier…",
+   "femaleName": "Cascadier…",
+   "owned": 0.5,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 88,
+   "name": "Crystal Bearer…",
+   "femaleName": "Crystal Bearer…",
+   "owned": 0.8,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 89,
+   "name": "Stormlord…",
+   "femaleName": "Stormlady…",
+   "owned": 45.6,
+   "rarity": "Common"
+  },
+  {
+   "id": 90,
+   "name": "Serpentlord…",
+   "femaleName": "Serpentlady…",
+   "owned": 40.7,
+   "rarity": "Common"
+  },
+  {
+   "id": 91,
+   "name": "Flamelord…",
+   "femaleName": "Flamelady…",
+   "owned": 39.7,
+   "rarity": "Common"
+  },
+  {
+   "id": 92,
+   "name": "…The Stormsworn",
+   "femaleName": "…The Stormsworn",
+   "owned": 1.5,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 93,
+   "name": "…The Serpentsworn",
+   "femaleName": "…The Serpentsworn",
+   "owned": 1.5,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 94,
+   "name": "…The Flamesworn",
+   "femaleName": "…The Flamesworn",
+   "owned": 1.4,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 95,
+   "name": "Stormcarrier…",
+   "femaleName": "Stormcarrier…",
+   "owned": 9.7,
+   "rarity": "Epic"
+  },
+  {
+   "id": 96,
+   "name": "Serpentcarrier…",
+   "femaleName": "Serpentcarrier…",
+   "owned": 8.4,
+   "rarity": "Epic"
+  },
+  {
+   "id": 97,
+   "name": "Flamecarrier…",
+   "femaleName": "Flamecarrier…",
+   "owned": 7.9,
+   "rarity": "Epic"
+  },
+  {
+   "id": 98,
+   "name": "Stormbringer…",
+   "femaleName": "Stormbringer…",
+   "owned": 9.4,
+   "rarity": "Epic"
+  },
+  {
+   "id": 99,
+   "name": "Serpentbringer…",
+   "femaleName": "Serpentbringer…",
+   "owned": 8.1,
+   "rarity": "Epic"
+  },
+  {
+   "id": 100,
+   "name": "Flamebringer…",
+   "femaleName": "Flamebringer…",
+   "owned": 7.7,
+   "rarity": "Epic"
+  },
+  {
+   "id": 101,
+   "name": "Featherfoot…",
+   "femaleName": "Featherfoot…",
+   "owned": 0.3,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 102,
+   "name": "A Bo's Best Friend…",
+   "femaleName": "A Bo's Best Friend…",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 103,
+   "name": "Lightning…",
+   "femaleName": "Lightning…",
+   "owned": 0.3,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 104,
+   "name": "Cavalier…",
+   "femaleName": "Cavalier…",
+   "owned": 44.4,
+   "rarity": "Common"
+  },
+  {
+   "id": 105,
+   "name": "…The Wanderer's Shadow",
+   "femaleName": "…The Wanderer's Shadow",
+   "owned": 0.4,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 106,
+   "name": "…Green Eyes",
+   "femaleName": "…Green Eyes",
+   "owned": 18.1,
+   "rarity": "Rare"
+  },
+  {
+   "id": 107,
+   "name": "…The Strategist",
+   "femaleName": "…The Strategist",
+   "owned": 17.8,
+   "rarity": "Rare"
+  },
+  {
+   "id": 108,
+   "name": "…The Reaper",
+   "femaleName": "…The Reaper",
+   "owned": 5.2,
+   "rarity": "Epic"
+  },
+  {
+   "id": 109,
+   "name": "Dungeon Master…",
+   "femaleName": "Dungeon Master…",
+   "owned": 82.4,
+   "rarity": "Common"
+  },
+  {
+   "id": 110,
+   "name": "…Tempter of Fate",
+   "femaleName": "…Temptress of Fate",
+   "owned": 48.1,
+   "rarity": "Common"
+  },
+  {
+   "id": 111,
+   "name": "Elite Cascadier…",
+   "femaleName": "Elite Cascadier…",
+   "owned": 7.0,
+   "rarity": "Epic"
+  },
+  {
+   "id": 112,
+   "name": "Storm Puppy…",
+   "femaleName": "Storm Puppy…",
+   "owned": 41.9,
+   "rarity": "Common"
+  },
+  {
+   "id": 113,
+   "name": "Storm Howler…",
+   "femaleName": "Storm Howler…",
+   "owned": 39.8,
+   "rarity": "Common"
+  },
+  {
+   "id": 114,
+   "name": "Storm Growler…",
+   "femaleName": "Storm Growler…",
+   "owned": 34.1,
+   "rarity": "Common"
+  },
+  {
+   "id": 115,
+   "name": "Storm Hound…",
+   "femaleName": "Storm Hound…",
+   "owned": 27.3,
+   "rarity": "Rare"
+  },
+  {
+   "id": 116,
+   "name": "Storm Stalker…",
+   "femaleName": "Storm Stalker…",
+   "owned": 20.7,
+   "rarity": "Rare"
+  },
+  {
+   "id": 117,
+   "name": "Storm Chaser…",
+   "femaleName": "Storm Chaser…",
+   "owned": 14.7,
+   "rarity": "Rare"
+  },
+  {
+   "id": 118,
+   "name": "Naago's Friend…",
+   "femaleName": "Naago's Friend…",
+   "owned": 46.7,
+   "rarity": "Common"
+  },
+  {
+   "id": 119,
+   "name": "Naago's Partner…",
+   "femaleName": "Naago's Partner…",
+   "owned": 11.5,
+   "rarity": "Rare"
+  },
+  {
+   "id": 120,
+   "name": "…Wings of Steel",
+   "femaleName": "…Wings of Steel",
+   "owned": 0.2,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 121,
+   "name": "…Wings of Fire",
+   "femaleName": "…Wings of Fire",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 122,
+   "name": "Serpent Puppy…",
+   "femaleName": "Serpent Puppy…",
+   "owned": 36.3,
+   "rarity": "Common"
+  },
+  {
+   "id": 123,
+   "name": "Serpent Howler…",
+   "femaleName": "Serpent Howler…",
+   "owned": 33.9,
+   "rarity": "Common"
+  },
+  {
+   "id": 124,
+   "name": "Serpent Growler…",
+   "femaleName": "Serpent Growler…",
+   "owned": 28.0,
+   "rarity": "Rare"
+  },
+  {
+   "id": 125,
+   "name": "Serpent Hound…",
+   "femaleName": "Serpent Hound…",
+   "owned": 21.8,
+   "rarity": "Rare"
+  },
+  {
+   "id": 126,
+   "name": "Serpent Stalker…",
+   "femaleName": "Serpent Stalker…",
+   "owned": 16.3,
+   "rarity": "Rare"
+  },
+  {
+   "id": 127,
+   "name": "Serpent Chaser…",
+   "femaleName": "Serpent Chaser…",
+   "owned": 11.7,
+   "rarity": "Rare"
+  },
+  {
+   "id": 128,
+   "name": "Deep Canal Raider…",
+   "femaleName": "Deep Canal Raider…",
+   "owned": 39.6,
+   "rarity": "Common"
+  },
+  {
+   "id": 129,
+   "name": "Deep Canal Dweller…",
+   "femaleName": "Deep Canal Dweller…",
+   "owned": 7.6,
+   "rarity": "Epic"
+  },
+  {
+   "id": 130,
+   "name": "…The Luckiest of Lords",
+   "femaleName": "…The Luckiest of Ladies",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 131,
+   "name": "Crimson Explorer…",
+   "femaleName": "Crimson Explorer…",
+   "owned": 14.9,
+   "rarity": "Rare"
+  },
+  {
+   "id": 132,
+   "name": "Flame Puppy…",
+   "femaleName": "Flame Puppy…",
+   "owned": 35.7,
+   "rarity": "Common"
+  },
+  {
+   "id": 133,
+   "name": "Flame Howler…",
+   "femaleName": "Flame Howler…",
+   "owned": 33.4,
+   "rarity": "Common"
+  },
+  {
+   "id": 134,
+   "name": "Flame Growler…",
+   "femaleName": "Flame Growler…",
+   "owned": 27.7,
+   "rarity": "Rare"
+  },
+  {
+   "id": 135,
+   "name": "Flame Hound…",
+   "femaleName": "Flame Hound…",
+   "owned": 21.7,
+   "rarity": "Rare"
+  },
+  {
+   "id": 136,
+   "name": "Flame Stalker…",
+   "femaleName": "Flame Stalker…",
+   "owned": 16.2,
+   "rarity": "Rare"
+  },
+  {
+   "id": 137,
+   "name": "Flame Chaser…",
+   "femaleName": "Flame Chaser…",
+   "owned": 11.5,
+   "rarity": "Rare"
+  },
+  {
+   "id": 138,
+   "name": "…The Legend",
+   "femaleName": "…The Legend",
+   "owned": 8.4,
+   "rarity": "Epic"
+  },
+  {
+   "id": 139,
+   "name": "Raubahn's Left Arm…",
+   "femaleName": "Raubahn's Left Arm…",
+   "owned": 88.4,
+   "rarity": "Common"
+  },
+  {
+   "id": 140,
+   "name": "…Of the Blue",
+   "femaleName": "…Of the Blue",
+   "owned": 42.4,
+   "rarity": "Common"
+  },
+  {
+   "id": 141,
+   "name": "…Fashion Leader",
+   "femaleName": "…Fashion Leader",
+   "owned": 57.6,
+   "rarity": "Common"
+  },
+  {
+   "id": 142,
+   "name": "…The Ravenous Wolf",
+   "femaleName": "…The Ravenous Wolf",
+   "owned": 0.2,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 143,
+   "name": "…The Alpha Wolf",
+   "femaleName": "…The Alpha Wolf",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 144,
+   "name": "…The Heart of the Party",
+   "femaleName": "…The Heart of the Party",
+   "owned": 95.9,
+   "rarity": "Common"
+  },
+  {
+   "id": 145,
+   "name": "Brother of Ash…",
+   "femaleName": "Sister of Ash…",
+   "owned": 33.1,
+   "rarity": "Common"
+  },
+  {
+   "id": 146,
+   "name": "Sylph-Friend…",
+   "femaleName": "Sylph-Friend…",
+   "owned": 32.9,
+   "rarity": "Common"
+  },
+  {
+   "id": 147,
+   "name": "Treasure Hunter…",
+   "femaleName": "Treasure Hunter…",
+   "owned": 7.6,
+   "rarity": "Epic"
+  },
+  {
+   "id": 148,
+   "name": "789th Order Champion…",
+   "femaleName": "789th Order Champion…",
+   "owned": 31.6,
+   "rarity": "Common"
+  },
+  {
+   "id": 149,
+   "name": "Novv Clutchmate…",
+   "femaleName": "Novv Clutchmate…",
+   "owned": 30.7,
+   "rarity": "Common"
+  },
+  {
+   "id": 150,
+   "name": "…The Ambitious Angler",
+   "femaleName": "…The Ambitious Angler",
+   "owned": 20.0,
+   "rarity": "Rare"
+  },
+  {
+   "id": 151,
+   "name": "…The Meat Shield",
+   "femaleName": "…The Meat Shield",
+   "owned": 30.8,
+   "rarity": "Common"
+  },
+  {
+   "id": 152,
+   "name": "…The Meat Axe",
+   "femaleName": "…The Meat Axe",
+   "owned": 31.1,
+   "rarity": "Common"
+  },
+  {
+   "id": 153,
+   "name": "…Of the Stalwart Shield",
+   "femaleName": "…Of the Stalwart Shield",
+   "owned": 23.7,
+   "rarity": "Rare"
+  },
+  {
+   "id": 154,
+   "name": "…Of the Stalwart Axe",
+   "femaleName": "…Of the Stalwart Axe",
+   "owned": 24.3,
+   "rarity": "Rare"
+  },
+  {
+   "id": 155,
+   "name": "Frontline Forerunner…",
+   "femaleName": "Frontline Forerunner…",
+   "owned": 15.9,
+   "rarity": "Rare"
+  },
+  {
+   "id": 156,
+   "name": "Storm Forerunner…",
+   "femaleName": "Storm Forerunner…",
+   "owned": 1.5,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 157,
+   "name": "Flame Forerunner…",
+   "femaleName": "Flame Forerunner…",
+   "owned": 1.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 158,
+   "name": "Serpent Forerunner…",
+   "femaleName": "Serpent Forerunner…",
+   "owned": 1.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 159,
+   "name": "Drone Sniper…",
+   "femaleName": "Drone Sniper…",
+   "owned": 39.6,
+   "rarity": "Common"
+  },
+  {
+   "id": 160,
+   "name": "Heliodrome Hero…",
+   "femaleName": "Heliodrome Hero…",
+   "owned": 24.4,
+   "rarity": "Rare"
+  },
+  {
+   "id": 161,
+   "name": "Hunter for Hire…",
+   "femaleName": "Hunter for Hire…",
+   "owned": 18.1,
+   "rarity": "Rare"
+  },
+  {
+   "id": 162,
+   "name": "Seeker of Fortune…",
+   "femaleName": "Seeker of Fortune…",
+   "owned": 18.0,
+   "rarity": "Rare"
+  },
+  {
+   "id": 163,
+   "name": "Seasoned Tracker…",
+   "femaleName": "Seasoned Tracker…",
+   "owned": 15.7,
+   "rarity": "Rare"
+  },
+  {
+   "id": 164,
+   "name": "Bounty Hunter…",
+   "femaleName": "Bounty Hunter…",
+   "owned": 6.8,
+   "rarity": "Epic"
+  },
+  {
+   "id": 165,
+   "name": "Soldier of Fortune…",
+   "femaleName": "Soldier of Fortune…",
+   "owned": 36.9,
+   "rarity": "Common"
+  },
+  {
+   "id": 166,
+   "name": "…Captain of the Hunt",
+   "femaleName": "…Captain of the Hunt",
+   "owned": 11.3,
+   "rarity": "Rare"
+  },
+  {
+   "id": 167,
+   "name": "Rafflesia Reaper…",
+   "femaleName": "Rafflesia Reaper…",
+   "owned": 30.2,
+   "rarity": "Common"
+  },
+  {
+   "id": 168,
+   "name": "Melusine Mauler…",
+   "femaleName": "Melusine Mauler…",
+   "owned": 28.0,
+   "rarity": "Rare"
+  },
+  {
+   "id": 169,
+   "name": "…The Avatar",
+   "femaleName": "…The Avatar",
+   "owned": 27.8,
+   "rarity": "Rare"
+  },
+  {
+   "id": 170,
+   "name": "…Domitor",
+   "femaleName": "…Domitrix",
+   "owned": 30.2,
+   "rarity": "Common"
+  },
+  {
+   "id": 171,
+   "name": "The Disassembler…",
+   "femaleName": "The Disassembler…",
+   "owned": 16.9,
+   "rarity": "Rare"
+  },
+  {
+   "id": 172,
+   "name": "…Eversharp",
+   "femaleName": "…Eversharp",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 173,
+   "name": "Bearer of the Coffer…",
+   "femaleName": "Bearer of the Coffer…",
+   "owned": 3.3,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 174,
+   "name": "…Defender of Eorzea",
+   "femaleName": "…Defender of Eorzea",
+   "owned": 95.0,
+   "rarity": "Common"
+  },
+  {
+   "id": 175,
+   "name": "…The Postman",
+   "femaleName": "…The Postwoman",
+   "owned": 51.3,
+   "rarity": "Common"
+  },
+  {
+   "id": 176,
+   "name": "Ehcatl Blackguard…",
+   "femaleName": "Ehcatl Blackguard…",
+   "owned": 32.4,
+   "rarity": "Common"
+  },
+  {
+   "id": 177,
+   "name": "…The Negotiator",
+   "femaleName": "…The Negotiator",
+   "owned": 26.0,
+   "rarity": "Rare"
+  },
+  {
+   "id": 178,
+   "name": "…The Final Witness",
+   "femaleName": "…The Final Witness",
+   "owned": 61.7,
+   "rarity": "Common"
+  },
+  {
+   "id": 179,
+   "name": "…Of Dragons Deep",
+   "femaleName": "…Of Dragons Deep",
+   "owned": 9.7,
+   "rarity": "Epic"
+  },
+  {
+   "id": 180,
+   "name": "Master Caster…",
+   "femaleName": "Master Caster…",
+   "owned": 5.8,
+   "rarity": "Epic"
+  },
+  {
+   "id": 181,
+   "name": "…The New Sun",
+   "femaleName": "…The New Sun",
+   "owned": 88.1,
+   "rarity": "Common"
+  },
+  {
+   "id": 182,
+   "name": "…The Shadow",
+   "femaleName": "…The Shadow",
+   "owned": 19.7,
+   "rarity": "Rare"
+  },
+  {
+   "id": 183,
+   "name": "Icebreaker…",
+   "femaleName": "Icebreaker…",
+   "owned": 94.7,
+   "rarity": "Common"
+  },
+  {
+   "id": 184,
+   "name": "…Of the Silver Lining",
+   "femaleName": "…Of the Silver Lining",
+   "owned": 93.6,
+   "rarity": "Common"
+  },
+  {
+   "id": 185,
+   "name": "Gentleman…",
+   "femaleName": "Gentlewoman…",
+   "owned": 73.3,
+   "rarity": "Common"
+  },
+  {
+   "id": 186,
+   "name": "Cupid…",
+   "femaleName": "Cupid…",
+   "owned": 6.9,
+   "rarity": "Epic"
+  },
+  {
+   "id": 187,
+   "name": "…Tamer of Steeds",
+   "femaleName": "…Tamer of Steeds",
+   "owned": 66.8,
+   "rarity": "Common"
+  },
+  {
+   "id": 188,
+   "name": "…The Unsevered",
+   "femaleName": "…The Unsevered",
+   "owned": 76.9,
+   "rarity": "Common"
+  },
+  {
+   "id": 189,
+   "name": "Slaughterhouse…",
+   "femaleName": "Slaughterhouse…",
+   "owned": 11.1,
+   "rarity": "Rare"
+  },
+  {
+   "id": 190,
+   "name": "…The Hand of Mercy",
+   "femaleName": "…The Hand of Mercy",
+   "owned": 1.8,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 191,
+   "name": "…The Light in Hand",
+   "femaleName": "…The Light in Hand",
+   "owned": 7.2,
+   "rarity": "Epic"
+  },
+  {
+   "id": 192,
+   "name": "…The Light of the Land",
+   "femaleName": "…The Light of the Land",
+   "owned": 7.2,
+   "rarity": "Epic"
+  },
+  {
+   "id": 193,
+   "name": "…Z",
+   "femaleName": "…Z",
+   "owned": 28.5,
+   "rarity": "Rare"
+  },
+  {
+   "id": 194,
+   "name": "Golemancer…",
+   "femaleName": "Golemancer…",
+   "owned": 5.1,
+   "rarity": "Epic"
+  },
+  {
+   "id": 195,
+   "name": "Gambler…",
+   "femaleName": "Gambler…",
+   "owned": 92.6,
+   "rarity": "Common"
+  },
+  {
+   "id": 196,
+   "name": "High Roller…",
+   "femaleName": "High Roller…",
+   "owned": 0.7,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 197,
+   "name": "Chocobo Breeder…",
+   "femaleName": "Chocobo Breeder…",
+   "owned": 19.2,
+   "rarity": "Rare"
+  },
+  {
+   "id": 198,
+   "name": "Chocobo Trainer…",
+   "femaleName": "Chocobo Trainer…",
+   "owned": 3.2,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 199,
+   "name": "Bug Boy…",
+   "femaleName": "Bug Girl…",
+   "owned": 55.1,
+   "rarity": "Common"
+  },
+  {
+   "id": 200,
+   "name": "Senior Jockey…",
+   "femaleName": "Senior Jockey…",
+   "owned": 6.5,
+   "rarity": "Epic"
+  },
+  {
+   "id": 201,
+   "name": "Veteran Jockey…",
+   "femaleName": "Veteran Jockey…",
+   "owned": 0.5,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 202,
+   "name": "…The First Across",
+   "femaleName": "…The First Across",
+   "owned": 1.5,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 203,
+   "name": "Deck Holder…",
+   "femaleName": "Deck Holder…",
+   "owned": 81.9,
+   "rarity": "Common"
+  },
+  {
+   "id": 204,
+   "name": "Deck Hoarder…",
+   "femaleName": "Deck Hoarder…",
+   "owned": 71.5,
+   "rarity": "Common"
+  },
+  {
+   "id": 205,
+   "name": "…The Trinity",
+   "femaleName": "…The Trinity",
+   "owned": 1.9,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 206,
+   "name": "Duelist…",
+   "femaleName": "Duelist…",
+   "owned": 6.8,
+   "rarity": "Epic"
+  },
+  {
+   "id": 207,
+   "name": "Keymaster…",
+   "femaleName": "Gatekeeper…",
+   "owned": 23.3,
+   "rarity": "Rare"
+  },
+  {
+   "id": 208,
+   "name": "…The Fungah",
+   "femaleName": "…The Fungah",
+   "owned": 12.7,
+   "rarity": "Rare"
+  },
+  {
+   "id": 209,
+   "name": "Moneybags…",
+   "femaleName": "Moneybags…",
+   "owned": 9.1,
+   "rarity": "Epic"
+  },
+  {
+   "id": 210,
+   "name": "…Raiser of Mountains",
+   "femaleName": "…Raiser of Mountains",
+   "owned": 25.6,
+   "rarity": "Rare"
+  },
+  {
+   "id": 211,
+   "name": "…Bearer of the Torch",
+   "femaleName": "…Bearer of the Torch",
+   "owned": 94.3,
+   "rarity": "Common"
+  },
+  {
+   "id": 212,
+   "name": "Postmaster…",
+   "femaleName": "Postmaster…",
+   "owned": 26.7,
+   "rarity": "Rare"
+  },
+  {
+   "id": 213,
+   "name": "Half-boiled Hero…",
+   "femaleName": "Half-boiled Heroine…",
+   "owned": 5.3,
+   "rarity": "Epic"
+  },
+  {
+   "id": 214,
+   "name": "Unbeliever…",
+   "femaleName": "Unbeliever…",
+   "owned": 93.7,
+   "rarity": "Common"
+  },
+  {
+   "id": 215,
+   "name": "…The Redeemed",
+   "femaleName": "…The Redeemed",
+   "owned": 93.6,
+   "rarity": "Common"
+  },
+  {
+   "id": 216,
+   "name": "Nidhogg Slayer…",
+   "femaleName": "Nidhogg Slayer…",
+   "owned": 92.9,
+   "rarity": "Common"
+  },
+  {
+   "id": 217,
+   "name": "…Of the Silver Fuller",
+   "femaleName": "…Of the Silver Fuller",
+   "owned": 92.8,
+   "rarity": "Common"
+  },
+  {
+   "id": 218,
+   "name": "…Imperial Nuisance",
+   "femaleName": "…Imperial Nuisance",
+   "owned": 92.7,
+   "rarity": "Common"
+  },
+  {
+   "id": 219,
+   "name": "Under-archon…",
+   "femaleName": "Under-archon…",
+   "owned": 92.5,
+   "rarity": "Common"
+  },
+  {
+   "id": 220,
+   "name": "The End of Ascalon…",
+   "femaleName": "The End of Ascalon…",
+   "owned": 92.4,
+   "rarity": "Common"
+  },
+  {
+   "id": 221,
+   "name": "Snake in the Grass…",
+   "femaleName": "Snake in the Grass…",
+   "owned": 43.9,
+   "rarity": "Common"
+  },
+  {
+   "id": 222,
+   "name": "…The Oathkeeper",
+   "femaleName": "…The Oathkeeper",
+   "owned": 63.5,
+   "rarity": "Common"
+  },
+  {
+   "id": 223,
+   "name": "…Of the 14th Chakra",
+   "femaleName": "…Of the 14th Chakra",
+   "owned": 55.1,
+   "rarity": "Common"
+  },
+  {
+   "id": 224,
+   "name": "…The Mythril Heart",
+   "femaleName": "…The Mythril Heart",
+   "owned": 62.4,
+   "rarity": "Common"
+  },
+  {
+   "id": 225,
+   "name": "…The Azure Dragoon",
+   "femaleName": "…The Azure Dragoon",
+   "owned": 62.2,
+   "rarity": "Common"
+  },
+  {
+   "id": 226,
+   "name": "…Skysinger",
+   "femaleName": "…Skysinger",
+   "owned": 61.6,
+   "rarity": "Common"
+  },
+  {
+   "id": 227,
+   "name": "Pure White…",
+   "femaleName": "Pure White…",
+   "owned": 66.1,
+   "rarity": "Common"
+  },
+  {
+   "id": 228,
+   "name": "Annihilator…",
+   "femaleName": "Annihilator…",
+   "owned": 60.9,
+   "rarity": "Common"
+  },
+  {
+   "id": 229,
+   "name": "…Dreadspawn",
+   "femaleName": "…Dreadspawn",
+   "owned": 64.3,
+   "rarity": "Common"
+  },
+  {
+   "id": 230,
+   "name": "Nymian Marine…",
+   "femaleName": "Nymian Marine…",
+   "owned": 61.1,
+   "rarity": "Common"
+  },
+  {
+   "id": 231,
+   "name": "…The Darkest Shadow",
+   "femaleName": "…The Darkest Shadow",
+   "owned": 57.5,
+   "rarity": "Common"
+  },
+  {
+   "id": 232,
+   "name": "…Blackblood",
+   "femaleName": "…Blackblood",
+   "owned": 63.8,
+   "rarity": "Common"
+  },
+  {
+   "id": 233,
+   "name": "Liberator…",
+   "femaleName": "Liberator…",
+   "owned": 59.8,
+   "rarity": "Common"
+  },
+  {
+   "id": 234,
+   "name": "Stargazer…",
+   "femaleName": "Stargazer…",
+   "owned": 58.1,
+   "rarity": "Common"
+  },
+  {
+   "id": 235,
+   "name": "Illuminati Quencher…",
+   "femaleName": "Illuminati Quencher…",
+   "owned": 81.6,
+   "rarity": "Common"
+  },
+  {
+   "id": 236,
+   "name": "…Finder of False Gods",
+   "femaleName": "…Finder of False Gods",
+   "owned": 71.0,
+   "rarity": "Common"
+  },
+  {
+   "id": 237,
+   "name": "Lighter than Air…",
+   "femaleName": "Lighter than Air…",
+   "owned": 40.2,
+   "rarity": "Common"
+  },
+  {
+   "id": 239,
+   "name": "Grandmaster of War…",
+   "femaleName": "Grandmaster of War…",
+   "owned": 44.3,
+   "rarity": "Common"
+  },
+  {
+   "id": 240,
+   "name": "Grandmaster of Magic…",
+   "femaleName": "Grandmaster of Magic…",
+   "owned": 50.0,
+   "rarity": "Common"
+  },
+  {
+   "id": 241,
+   "name": "Dark Driver…",
+   "femaleName": "Dark Driver…",
+   "owned": 29.3,
+   "rarity": "Rare"
+  },
+  {
+   "id": 242,
+   "name": "…Of the Stalwart Sword",
+   "femaleName": "…Of the Stalwart Sword",
+   "owned": 22.5,
+   "rarity": "Rare"
+  },
+  {
+   "id": 243,
+   "name": "Keeper of Knowledge…",
+   "femaleName": "Keeper of Knowledge…",
+   "owned": 1.6,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 244,
+   "name": "Canal Dweller…",
+   "femaleName": "Canal Dweller…",
+   "owned": 12.0,
+   "rarity": "Rare"
+  },
+  {
+   "id": 245,
+   "name": "Canal Lord…",
+   "femaleName": "Canal Lady…",
+   "owned": 0.5,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 246,
+   "name": "…The Necromancer",
+   "femaleName": "…The Necromancer",
+   "owned": 1.2,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 248,
+   "name": "Grandmaster of the Hand…",
+   "femaleName": "Grandmaster of the Hand…",
+   "owned": 57.5,
+   "rarity": "Common"
+  },
+  {
+   "id": 249,
+   "name": "Grandmaster of the Land…",
+   "femaleName": "Grandmaster of the Land…",
+   "owned": 61.2,
+   "rarity": "Common"
+  },
+  {
+   "id": 250,
+   "name": "Molder of Masterpieces…",
+   "femaleName": "Molder of Masterpieces…",
+   "owned": 43.7,
+   "rarity": "Common"
+  },
+  {
+   "id": 251,
+   "name": "Amasser of Masterpieces…",
+   "femaleName": "Amasser of Masterpieces…",
+   "owned": 15.2,
+   "rarity": "Rare"
+  },
+  {
+   "id": 252,
+   "name": "Business Associate…",
+   "femaleName": "Business Associate…",
+   "owned": 13.4,
+   "rarity": "Rare"
+  },
+  {
+   "id": 253,
+   "name": "Master Carpenter…",
+   "femaleName": "Master Carpenter…",
+   "owned": 1.3,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 254,
+   "name": "Master Blacksmith…",
+   "femaleName": "Master Blacksmith…",
+   "owned": 1.6,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 255,
+   "name": "Master Armorer…",
+   "femaleName": "Master Armorer…",
+   "owned": 1.2,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 256,
+   "name": "Master Goldsmith…",
+   "femaleName": "Master Goldsmith…",
+   "owned": 1.5,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 257,
+   "name": "Master Leatherworker…",
+   "femaleName": "Master Leatherworker…",
+   "owned": 1.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 258,
+   "name": "Master Weaver…",
+   "femaleName": "Master Weaver…",
+   "owned": 1.3,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 259,
+   "name": "Master Alchemist…",
+   "femaleName": "Master Alchemist…",
+   "owned": 3.2,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 260,
+   "name": "Master Culinarian…",
+   "femaleName": "Master Culinarian…",
+   "owned": 3.6,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 261,
+   "name": "Master Miner…",
+   "femaleName": "Master Miner…",
+   "owned": 4.9,
+   "rarity": "Epic"
+  },
+  {
+   "id": 262,
+   "name": "Master Botanist…",
+   "femaleName": "Master Botanist…",
+   "owned": 5.1,
+   "rarity": "Epic"
+  },
+  {
+   "id": 263,
+   "name": "Master Fisher…",
+   "femaleName": "Master Fisher…",
+   "owned": 3.5,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 264,
+   "name": "…The Fortunate",
+   "femaleName": "…The Fortunate",
+   "owned": 1.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 265,
+   "name": "Good Samaritan…",
+   "femaleName": "Good Samaritan…",
+   "owned": 20.0,
+   "rarity": "Rare"
+  },
+  {
+   "id": 266,
+   "name": "Minion Collector…",
+   "femaleName": "Minion Collector…",
+   "owned": 82.5,
+   "rarity": "Common"
+  },
+  {
+   "id": 267,
+   "name": "Minion Master…",
+   "femaleName": "Minion Master…",
+   "owned": 68.1,
+   "rarity": "Common"
+  },
+  {
+   "id": 268,
+   "name": "Mammeteer…",
+   "femaleName": "Mammeteer…",
+   "owned": 79.3,
+   "rarity": "Common"
+  },
+  {
+   "id": 269,
+   "name": "…Prince of Verminion",
+   "femaleName": "…Princess of Verminion",
+   "owned": 0.4,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 270,
+   "name": "…Lord of Verminion",
+   "femaleName": "…Lady of Verminion",
+   "owned": 0.3,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 271,
+   "name": "…House Fortemps Knight",
+   "femaleName": "…House Fortemps Knight",
+   "owned": 92.0,
+   "rarity": "Common"
+  },
+  {
+   "id": 272,
+   "name": "Sky Pirate…",
+   "femaleName": "Sky Pirate…",
+   "owned": 78.9,
+   "rarity": "Common"
+  },
+  {
+   "id": 273,
+   "name": "…The Noumenon",
+   "femaleName": "…The Noumenon",
+   "owned": 50.6,
+   "rarity": "Common"
+  },
+  {
+   "id": 274,
+   "name": "Sundrop Dancer…",
+   "femaleName": "Sundrop Dancer…",
+   "owned": 37.0,
+   "rarity": "Common"
+  },
+  {
+   "id": 275,
+   "name": "Myth Breaker…",
+   "femaleName": "Myth Breaker…",
+   "owned": 70.0,
+   "rarity": "Common"
+  },
+  {
+   "id": 276,
+   "name": "Veteran Explorer…",
+   "femaleName": "Veteran Explorer…",
+   "owned": 18.1,
+   "rarity": "Rare"
+  },
+  {
+   "id": 277,
+   "name": "Special Advisor…",
+   "femaleName": "Special Advisor…",
+   "owned": 36.7,
+   "rarity": "Common"
+  },
+  {
+   "id": 278,
+   "name": "Notorious Monster Slayer…",
+   "femaleName": "Notorious Monster Slayer…",
+   "owned": 0.3,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 279,
+   "name": "Hungry Wolf…",
+   "femaleName": "Hungry Wolf…",
+   "owned": 2.2,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 280,
+   "name": "…The Devourer",
+   "femaleName": "…The Devourer",
+   "owned": 0.9,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 281,
+   "name": "…The Unmoving",
+   "femaleName": "…The Unmoving",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 282,
+   "name": "…The Unrelenting",
+   "femaleName": "…The Unrelenting",
+   "owned": 0.2,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 283,
+   "name": "…The Unseen",
+   "femaleName": "…The Unseen",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 284,
+   "name": "…The Unleashed",
+   "femaleName": "…The Unleashed",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 285,
+   "name": "…The Undamaged",
+   "femaleName": "…The Undamaged",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 286,
+   "name": "Mentor…",
+   "femaleName": "Mentor…",
+   "owned": 9.5,
+   "rarity": "Epic"
+  },
+  {
+   "id": 287,
+   "name": "Mentor of Mentors…",
+   "femaleName": "Mentor of Mentors…",
+   "owned": 3.2,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 288,
+   "name": "Carrier of the Kettle…",
+   "femaleName": "Carrier of the Kettle…",
+   "owned": 16.2,
+   "rarity": "Rare"
+  },
+  {
+   "id": 289,
+   "name": "…The Gear of Change",
+   "femaleName": "…The Gear of Change",
+   "owned": 91.7,
+   "rarity": "Common"
+  },
+  {
+   "id": 290,
+   "name": "…Allthoughts",
+   "femaleName": "…Allthoughts",
+   "owned": 78.2,
+   "rarity": "Common"
+  },
+  {
+   "id": 291,
+   "name": "…The Newmind",
+   "femaleName": "…The Newmind",
+   "owned": 39.6,
+   "rarity": "Common"
+  },
+  {
+   "id": 292,
+   "name": "…The Dragonsong",
+   "femaleName": "…The Dragonsong",
+   "owned": 91.6,
+   "rarity": "Common"
+  },
+  {
+   "id": 293,
+   "name": "Polis Raider…",
+   "femaleName": "Polis Raider…",
+   "owned": 49.5,
+   "rarity": "Common"
+  },
+  {
+   "id": 294,
+   "name": "Polis Dweller…",
+   "femaleName": "Polis Dweller…",
+   "owned": 13.1,
+   "rarity": "Rare"
+  },
+  {
+   "id": 295,
+   "name": "Polis Lord…",
+   "femaleName": "Polis Lady…",
+   "owned": 0.7,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 296,
+   "name": "Pom Friend…",
+   "femaleName": "Pom Friend…",
+   "owned": 41.9,
+   "rarity": "Common"
+  },
+  {
+   "id": 297,
+   "name": "Leader of the Pack…",
+   "femaleName": "Leader of the Pack…",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 298,
+   "name": "Beta Wolf…",
+   "femaleName": "Beta Wolf…",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 299,
+   "name": "Hunter Wolf…",
+   "femaleName": "Hunter Wolf…",
+   "owned": 0.3,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 300,
+   "name": "Bronze Wolf…",
+   "femaleName": "Bronze Wolf…",
+   "owned": 1.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 301,
+   "name": "Silver Wolf…",
+   "femaleName": "Silver Wolf…",
+   "owned": 0.9,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 302,
+   "name": "Gold Wolf…",
+   "femaleName": "Gold Wolf…",
+   "owned": 0.6,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 303,
+   "name": "Platinum Wolf…",
+   "femaleName": "Platinum Wolf…",
+   "owned": 0.4,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 304,
+   "name": "Diamond Wolf…",
+   "femaleName": "Diamond Wolf…",
+   "owned": 0.2,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 305,
+   "name": "…Of the First Pack",
+   "femaleName": "…Of the First Pack",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 306,
+   "name": "…Of the Second Pack",
+   "femaleName": "…Of the Second Pack",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 307,
+   "name": "…Of the Hungry Pack",
+   "femaleName": "…Of the Hungry Pack",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 308,
+   "name": "…Of the Bronze Pack",
+   "femaleName": "…Of the Bronze Pack",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 309,
+   "name": "…Of the Silver Pack",
+   "femaleName": "…Of the Silver Pack",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 310,
+   "name": "…Of the Gold Pack",
+   "femaleName": "…Of the Gold Pack",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 311,
+   "name": "…Of the Platinum Pack",
+   "femaleName": "…Of the Platinum Pack",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 312,
+   "name": "…Of the Diamond Pack",
+   "femaleName": "…Of the Diamond Pack",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 313,
+   "name": "…The Knight of Glory",
+   "femaleName": "…The Knight of Glory",
+   "owned": 0.6,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 314,
+   "name": "…The Chief Mourner",
+   "femaleName": "…The Chief Mourner",
+   "owned": 60.4,
+   "rarity": "Common"
+  },
+  {
+   "id": 315,
+   "name": "…The Wings of Time",
+   "femaleName": "…The Wings of Time",
+   "owned": 75.6,
+   "rarity": "Common"
+  },
+  {
+   "id": 316,
+   "name": "…Surrenderer of Souls",
+   "femaleName": "…Surrenderer of Souls",
+   "owned": 91.3,
+   "rarity": "Common"
+  },
+  {
+   "id": 317,
+   "name": "Khloe's Friend…",
+   "femaleName": "Khloe's Friend…",
+   "owned": 65.1,
+   "rarity": "Common"
+  },
+  {
+   "id": 318,
+   "name": "Khloe's Best Friend…",
+   "femaleName": "Khloe's Best Friend…",
+   "owned": 23.8,
+   "rarity": "Rare"
+  },
+  {
+   "id": 319,
+   "name": "…Hero of Gelmorra",
+   "femaleName": "…Hero of Gelmorra",
+   "owned": 45.8,
+   "rarity": "Common"
+  },
+  {
+   "id": 320,
+   "name": "…Lightbringer",
+   "femaleName": "…Lightbringer",
+   "owned": 17.0,
+   "rarity": "Rare"
+  },
+  {
+   "id": 321,
+   "name": "Lonely Explorer…",
+   "femaleName": "Lonely Explorer…",
+   "owned": 6.8,
+   "rarity": "Epic"
+  },
+  {
+   "id": 322,
+   "name": "…The Lucky",
+   "femaleName": "…The Lucky",
+   "owned": 2.7,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 323,
+   "name": "…Of the Sixth Sense",
+   "femaleName": "…Of the Sixth Sense",
+   "owned": 2.8,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 324,
+   "name": "Corpse Dancer…",
+   "femaleName": "Corpse Dancer…",
+   "owned": 39.3,
+   "rarity": "Common"
+  },
+  {
+   "id": 325,
+   "name": "Makai Master…",
+   "femaleName": "Makai Master…",
+   "owned": 11.8,
+   "rarity": "Rare"
+  },
+  {
+   "id": 326,
+   "name": "Garo…",
+   "femaleName": "Garo…",
+   "owned": 16.3,
+   "rarity": "Rare"
+  },
+  {
+   "id": 327,
+   "name": "Makai Monk…",
+   "femaleName": "Makai Monk…",
+   "owned": 15.3,
+   "rarity": "Rare"
+  },
+  {
+   "id": 328,
+   "name": "Barago…",
+   "femaleName": "Barago…",
+   "owned": 15.5,
+   "rarity": "Rare"
+  },
+  {
+   "id": 329,
+   "name": "Dan…",
+   "femaleName": "Dan…",
+   "owned": 16.2,
+   "rarity": "Rare"
+  },
+  {
+   "id": 330,
+   "name": "Makai Bard…",
+   "femaleName": "Makai Bard…",
+   "owned": 16.6,
+   "rarity": "Rare"
+  },
+  {
+   "id": 331,
+   "name": "Makai Black Mage…",
+   "femaleName": "Makai Black Mage…",
+   "owned": 15.3,
+   "rarity": "Rare"
+  },
+  {
+   "id": 332,
+   "name": "Makai White Mage…",
+   "femaleName": "Makai White Mage…",
+   "owned": 17.7,
+   "rarity": "Rare"
+  },
+  {
+   "id": 333,
+   "name": "Zero…",
+   "femaleName": "Zero…",
+   "owned": 15.7,
+   "rarity": "Rare"
+  },
+  {
+   "id": 334,
+   "name": "Makai Summoner…",
+   "femaleName": "Makai Summoner…",
+   "owned": 15.4,
+   "rarity": "Rare"
+  },
+  {
+   "id": 335,
+   "name": "Makai Scholar…",
+   "femaleName": "Makai Scholar…",
+   "owned": 15.3,
+   "rarity": "Rare"
+  },
+  {
+   "id": 336,
+   "name": "Kiba…",
+   "femaleName": "Kiba…",
+   "owned": 15.3,
+   "rarity": "Rare"
+  },
+  {
+   "id": 337,
+   "name": "Makai Machinist…",
+   "femaleName": "Makai Machinist…",
+   "owned": 16.4,
+   "rarity": "Rare"
+  },
+  {
+   "id": 338,
+   "name": "Makai Astrologian…",
+   "femaleName": "Makai Astrologian…",
+   "owned": 15.1,
+   "rarity": "Rare"
+  },
+  {
+   "id": 339,
+   "name": "Moonlifter…",
+   "femaleName": "Moonlifter…",
+   "owned": 28.5,
+   "rarity": "Rare"
+  },
+  {
+   "id": 340,
+   "name": "…The Finest Pupil's Ally",
+   "femaleName": "…The Finest Pupil's Ally",
+   "owned": 91.2,
+   "rarity": "Common"
+  },
+  {
+   "id": 341,
+   "name": "Fatewalker…",
+   "femaleName": "Fatewalker…",
+   "owned": 91.1,
+   "rarity": "Common"
+  },
+  {
+   "id": 342,
+   "name": "…Of the Holy Body",
+   "femaleName": "…Of the Holy Body",
+   "owned": 34.0,
+   "rarity": "Common"
+  },
+  {
+   "id": 343,
+   "name": "Gigi's Best Friend…",
+   "femaleName": "Gigi's Best Friend…",
+   "owned": 66.3,
+   "rarity": "Common"
+  },
+  {
+   "id": 344,
+   "name": "…Tamer of the Undying Flame",
+   "femaleName": "…Tamer of the Undying Flame",
+   "owned": 51.1,
+   "rarity": "Common"
+  },
+  {
+   "id": 345,
+   "name": "Mortal Fist…",
+   "femaleName": "Mortal Fist…",
+   "owned": 33.1,
+   "rarity": "Common"
+  },
+  {
+   "id": 346,
+   "name": "…Rhalgr's Right Fist",
+   "femaleName": "…Rhalgr's Right Fist",
+   "owned": 0.7,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 347,
+   "name": "Tablesetter…",
+   "femaleName": "Tablesetter…",
+   "owned": 42.6,
+   "rarity": "Common"
+  },
+  {
+   "id": 348,
+   "name": "…Halone's Cup Bearer",
+   "femaleName": "…Halone's Cup Bearer",
+   "owned": 2.5,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 349,
+   "name": "Zhloe's Friend…",
+   "femaleName": "Zhloe's Friend…",
+   "owned": 53.8,
+   "rarity": "Common"
+  },
+  {
+   "id": 350,
+   "name": "Zhloe's Best Friend…",
+   "femaleName": "Zhloe's Best Friend…",
+   "owned": 14.8,
+   "rarity": "Rare"
+  },
+  {
+   "id": 351,
+   "name": "…Survivor of the Song",
+   "femaleName": "…Survivor of the Song",
+   "owned": 90.4,
+   "rarity": "Common"
+  },
+  {
+   "id": 352,
+   "name": "Ijin Traveler…",
+   "femaleName": "Ijin Traveler…",
+   "owned": 90.3,
+   "rarity": "Common"
+  },
+  {
+   "id": 353,
+   "name": "Confederate…",
+   "femaleName": "Confederate…",
+   "owned": 90.0,
+   "rarity": "Common"
+  },
+  {
+   "id": 354,
+   "name": "Adversary…",
+   "femaleName": "Adversary…",
+   "owned": 89.8,
+   "rarity": "Common"
+  },
+  {
+   "id": 355,
+   "name": "Steppe Warrior…",
+   "femaleName": "Steppe Warrior…",
+   "owned": 89.5,
+   "rarity": "Common"
+  },
+  {
+   "id": 356,
+   "name": "…The Returned",
+   "femaleName": "…The Returned",
+   "owned": 89.3,
+   "rarity": "Common"
+  },
+  {
+   "id": 357,
+   "name": "Lyse's Right Fist…",
+   "femaleName": "Lyse's Right Fist…",
+   "owned": 89.1,
+   "rarity": "Common"
+  },
+  {
+   "id": 358,
+   "name": "…The Liberator",
+   "femaleName": "…The Liberator",
+   "owned": 89.0,
+   "rarity": "Common"
+  },
+  {
+   "id": 359,
+   "name": "Deltascape Deleter…",
+   "femaleName": "Deltascape Deleter…",
+   "owned": 75.6,
+   "rarity": "Common"
+  },
+  {
+   "id": 360,
+   "name": "Ul Cup Champion…",
+   "femaleName": "Ul Cup Champion…",
+   "owned": 58.7,
+   "rarity": "Common"
+  },
+  {
+   "id": 361,
+   "name": "…The Fistful",
+   "femaleName": "…The Fistful",
+   "owned": 50.5,
+   "rarity": "Common"
+  },
+  {
+   "id": 362,
+   "name": "…Loved by the Axe",
+   "femaleName": "…Loved by the Axe",
+   "owned": 58.0,
+   "rarity": "Common"
+  },
+  {
+   "id": 363,
+   "name": "…The Blood Dragoon",
+   "femaleName": "…The Blood Dragoon",
+   "owned": 57.0,
+   "rarity": "Common"
+  },
+  {
+   "id": 364,
+   "name": "…Of the True Autumn",
+   "femaleName": "…Of the True Autumn",
+   "owned": 56.6,
+   "rarity": "Common"
+  },
+  {
+   "id": 365,
+   "name": "Padjal Protector…",
+   "femaleName": "Padjal Protector…",
+   "owned": 61.5,
+   "rarity": "Common"
+  },
+  {
+   "id": 366,
+   "name": "Gembreaker…",
+   "femaleName": "Gembreaker…",
+   "owned": 55.9,
+   "rarity": "Common"
+  },
+  {
+   "id": 367,
+   "name": "…The First Caller",
+   "femaleName": "…The First Caller",
+   "owned": 60.5,
+   "rarity": "Common"
+  },
+  {
+   "id": 368,
+   "name": "Keeper of the Lilacs…",
+   "femaleName": "Keeper of the Lilacs…",
+   "owned": 56.1,
+   "rarity": "Common"
+  },
+  {
+   "id": 369,
+   "name": "Eorzean Ninja…",
+   "femaleName": "Eorzean Ninja…",
+   "owned": 52.7,
+   "rarity": "Common"
+  },
+  {
+   "id": 370,
+   "name": "…Of the Swirling Abyss",
+   "femaleName": "…Of the Swirling Abyss",
+   "owned": 59.0,
+   "rarity": "Common"
+  },
+  {
+   "id": 371,
+   "name": "…The Howler",
+   "femaleName": "…The Howler",
+   "owned": 55.2,
+   "rarity": "Common"
+  },
+  {
+   "id": 372,
+   "name": "…Of the Eastern Skies",
+   "femaleName": "…Of the Eastern Skies",
+   "owned": 53.3,
+   "rarity": "Common"
+  },
+  {
+   "id": 373,
+   "name": "…The Red",
+   "femaleName": "…The Red",
+   "owned": 59.0,
+   "rarity": "Common"
+  },
+  {
+   "id": 374,
+   "name": "…Muso",
+   "femaleName": "…Muso",
+   "owned": 57.0,
+   "rarity": "Common"
+  },
+  {
+   "id": 375,
+   "name": "God of War…",
+   "femaleName": "Goddess of War…",
+   "owned": 40.4,
+   "rarity": "Common"
+  },
+  {
+   "id": 376,
+   "name": "God of Magic…",
+   "femaleName": "Goddess of Magic…",
+   "owned": 44.8,
+   "rarity": "Common"
+  },
+  {
+   "id": 377,
+   "name": "God of the Hand…",
+   "femaleName": "Goddess of the Hand…",
+   "owned": 54.7,
+   "rarity": "Common"
+  },
+  {
+   "id": 378,
+   "name": "God of the Land…",
+   "femaleName": "Goddess of the Land…",
+   "owned": 57.7,
+   "rarity": "Common"
+  },
+  {
+   "id": 379,
+   "name": "…Of the Longest Hunt",
+   "femaleName": "…Of the Longest Hunt",
+   "owned": 5.0,
+   "rarity": "Epic"
+  },
+  {
+   "id": 380,
+   "name": "…Of the Endless Hunt",
+   "femaleName": "…Of the Endless Hunt",
+   "owned": 0.7,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 381,
+   "name": "Thrillseeker…",
+   "femaleName": "Thrillseeker…",
+   "owned": 2.0,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 382,
+   "name": "Ultimate Thrillseeker…",
+   "femaleName": "Ultimate Thrillseeker…",
+   "owned": 0.6,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 383,
+   "name": "Canal Raider…",
+   "femaleName": "Canal Raider…",
+   "owned": 44.5,
+   "rarity": "Common"
+  },
+  {
+   "id": 384,
+   "name": "Hiruko Hunter…",
+   "femaleName": "Hiruko Hunter…",
+   "owned": 52.4,
+   "rarity": "Common"
+  },
+  {
+   "id": 385,
+   "name": "Heavenly Gate Crasher…",
+   "femaleName": "Heavenly Gate Crasher…",
+   "owned": 13.8,
+   "rarity": "Rare"
+  },
+  {
+   "id": 386,
+   "name": "True Hero…",
+   "femaleName": "True Hero…",
+   "owned": 5.8,
+   "rarity": "Epic"
+  },
+  {
+   "id": 387,
+   "name": "Lone Hero…",
+   "femaleName": "Lone Hero…",
+   "owned": 1.3,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 388,
+   "name": "Hoarder…",
+   "femaleName": "Hoarder…",
+   "owned": 0.2,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 389,
+   "name": "Vanguard…",
+   "femaleName": "Vanguard…",
+   "owned": 3.3,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 390,
+   "name": "Kurenai's Best Friend…",
+   "femaleName": "Kurenai's Best Friend…",
+   "owned": 39.4,
+   "rarity": "Common"
+  },
+  {
+   "id": 391,
+   "name": "Kurenai's Partner…",
+   "femaleName": "Kurenai's Partner…",
+   "owned": 10.0,
+   "rarity": "Rare"
+  },
+  {
+   "id": 392,
+   "name": "…Under the Moonlight",
+   "femaleName": "…Under the Moonlight",
+   "owned": 88.0,
+   "rarity": "Common"
+  },
+  {
+   "id": 393,
+   "name": "Siltwater Socialite…",
+   "femaleName": "Siltwater Socialite…",
+   "owned": 43.4,
+   "rarity": "Common"
+  },
+  {
+   "id": 394,
+   "name": "Matchmaker…",
+   "femaleName": "Matchmaker…",
+   "owned": 8.6,
+   "rarity": "Epic"
+  },
+  {
+   "id": 395,
+   "name": "Eorzean Ninja Warrior…",
+   "femaleName": "Eorzean Ninja Warrior…",
+   "owned": 14.0,
+   "rarity": "Rare"
+  },
+  {
+   "id": 396,
+   "name": "Calamatologist…",
+   "femaleName": "Calamatologist…",
+   "owned": 12.9,
+   "rarity": "Rare"
+  },
+  {
+   "id": 397,
+   "name": "…The Ultimate Legend",
+   "femaleName": "…The Ultimate Legend",
+   "owned": 13.5,
+   "rarity": "Rare"
+  },
+  {
+   "id": 398,
+   "name": "Monster Hunter…",
+   "femaleName": "Monster Hunter…",
+   "owned": 72.5,
+   "rarity": "Common"
+  },
+  {
+   "id": 399,
+   "name": "FRC 2018 Champion…",
+   "femaleName": "FRC 2018 Champion…",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 400,
+   "name": "FRC 2018 Finalist…",
+   "femaleName": "FRC 2018 Finalist…",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 401,
+   "name": "FRC 2018 Ranker…",
+   "femaleName": "FRC 2018 Ranker…",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 402,
+   "name": "Prelude in Violet…",
+   "femaleName": "Prelude in Violet…",
+   "owned": 87.8,
+   "rarity": "Common"
+  },
+  {
+   "id": 403,
+   "name": "…Philanthropist",
+   "femaleName": "…Philanthropist",
+   "owned": 46.9,
+   "rarity": "Common"
+  },
+  {
+   "id": 404,
+   "name": "Altar Boy…",
+   "femaleName": "Altar Girl…",
+   "owned": 46.8,
+   "rarity": "Common"
+  },
+  {
+   "id": 405,
+   "name": "…The Devout",
+   "femaleName": "…The Devout",
+   "owned": 12.6,
+   "rarity": "Rare"
+  },
+  {
+   "id": 406,
+   "name": "Invoker of Gods…",
+   "femaleName": "Invoker of Gods…",
+   "owned": 0.5,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 407,
+   "name": "Grandmaster Caster…",
+   "femaleName": "Grandmaster Caster…",
+   "owned": 2.8,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 408,
+   "name": "…Kyubi Tamer",
+   "femaleName": "…Kyubi Tamer",
+   "owned": 41.9,
+   "rarity": "Common"
+  },
+  {
+   "id": 409,
+   "name": "Mahjong Enthusiast…",
+   "femaleName": "Mahjong Enthusiast…",
+   "owned": 0.9,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 410,
+   "name": "Mahjong Master…",
+   "femaleName": "Mahjong Master…",
+   "owned": 0.4,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 411,
+   "name": "Little Piggy…",
+   "femaleName": "Little Piggy…",
+   "owned": 39.3,
+   "rarity": "Common"
+  },
+  {
+   "id": 412,
+   "name": "Tough Customer…",
+   "femaleName": "Tough Customer…",
+   "owned": 10.1,
+   "rarity": "Rare"
+  },
+  {
+   "id": 413,
+   "name": "Blue Blood…",
+   "femaleName": "Blue Blood…",
+   "owned": 49.7,
+   "rarity": "Common"
+  },
+  {
+   "id": 414,
+   "name": "…Mask of the Blue",
+   "femaleName": "…Mask of the Blue",
+   "owned": 27.7,
+   "rarity": "Rare"
+  },
+  {
+   "id": 415,
+   "name": "Perfect Blue…",
+   "femaleName": "Perfect Blue…",
+   "owned": 6.5,
+   "rarity": "Epic"
+  },
+  {
+   "id": 416,
+   "name": "Eurekan Explorer…",
+   "femaleName": "Eurekan Explorer…",
+   "owned": 25.5,
+   "rarity": "Rare"
+  },
+  {
+   "id": 417,
+   "name": "…A Requiem For Heroes",
+   "femaleName": "…A Requiem For Heroes",
+   "owned": 87.6,
+   "rarity": "Common"
+  },
+  {
+   "id": 418,
+   "name": "…The Soboro",
+   "femaleName": "…The Soboro",
+   "owned": 62.7,
+   "rarity": "Common"
+  },
+  {
+   "id": 419,
+   "name": "…Kageyama Killer",
+   "femaleName": "…Kageyama Killer",
+   "owned": 31.5,
+   "rarity": "Common"
+  },
+  {
+   "id": 420,
+   "name": "Kingsglaive…",
+   "femaleName": "Kingsglaive…",
+   "owned": 69.0,
+   "rarity": "Common"
+  },
+  {
+   "id": 421,
+   "name": "…Lord of the Fetch",
+   "femaleName": "…Lady of the Fetch",
+   "owned": 24.7,
+   "rarity": "Rare"
+  },
+  {
+   "id": 422,
+   "name": "Soul of War…",
+   "femaleName": "Soul of War…",
+   "owned": 36.6,
+   "rarity": "Common"
+  },
+  {
+   "id": 423,
+   "name": "Soul of Magic…",
+   "femaleName": "Soul of Magic…",
+   "owned": 41.1,
+   "rarity": "Common"
+  },
+  {
+   "id": 424,
+   "name": "Soul of the Craft…",
+   "femaleName": "Soul of the Craft…",
+   "owned": 51.6,
+   "rarity": "Common"
+  },
+  {
+   "id": 425,
+   "name": "Soul of the Harvest…",
+   "femaleName": "Soul of the Harvest…",
+   "owned": 54.3,
+   "rarity": "Common"
+  },
+  {
+   "id": 426,
+   "name": "Outlander…",
+   "femaleName": "Outlander…",
+   "owned": 86.8,
+   "rarity": "Common"
+  },
+  {
+   "id": 427,
+   "name": "…The Fae-touched",
+   "femaleName": "…The Fae-touched",
+   "owned": 86.3,
+   "rarity": "Common"
+  },
+  {
+   "id": 428,
+   "name": "Seeker of Hidden Truths…",
+   "femaleName": "Seeker of Hidden Truths…",
+   "owned": 85.9,
+   "rarity": "Common"
+  },
+  {
+   "id": 429,
+   "name": "…Of the Sunless Sea",
+   "femaleName": "…Of the Sunless Sea",
+   "owned": 85.7,
+   "rarity": "Common"
+  },
+  {
+   "id": 430,
+   "name": "Enemy of Innocence…",
+   "femaleName": "Enemy of Innocence…",
+   "owned": 85.4,
+   "rarity": "Common"
+  },
+  {
+   "id": 431,
+   "name": "Shadowbringer…",
+   "femaleName": "Shadowbringer…",
+   "owned": 85.2,
+   "rarity": "Common"
+  },
+  {
+   "id": 432,
+   "name": "Sworn Protector…",
+   "femaleName": "Sworn Protector…",
+   "owned": 57.2,
+   "rarity": "Common"
+  },
+  {
+   "id": 433,
+   "name": "…The Heart's Beat",
+   "femaleName": "…The Heart's Beat",
+   "owned": 59.3,
+   "rarity": "Common"
+  },
+  {
+   "id": 434,
+   "name": "Living Memory…",
+   "femaleName": "Living Memory…",
+   "owned": 36.2,
+   "rarity": "Common"
+  },
+  {
+   "id": 435,
+   "name": "Bulwark between Worlds…",
+   "femaleName": "Bulwark between Worlds…",
+   "owned": 31.0,
+   "rarity": "Common"
+  },
+  {
+   "id": 436,
+   "name": "…The Transcendent",
+   "femaleName": "…The Transcendent",
+   "owned": 27.4,
+   "rarity": "Rare"
+  },
+  {
+   "id": 437,
+   "name": "Worldcleaver…",
+   "femaleName": "Worldcleaver…",
+   "owned": 31.4,
+   "rarity": "Common"
+  },
+  {
+   "id": 438,
+   "name": "Bolt from the Black…",
+   "femaleName": "Bolt from the Black…",
+   "owned": 30.1,
+   "rarity": "Common"
+  },
+  {
+   "id": 439,
+   "name": "…The Song upon the Wind",
+   "femaleName": "…The Song upon the Wind",
+   "owned": 30.4,
+   "rarity": "Common"
+  },
+  {
+   "id": 440,
+   "name": "Firstblessed…",
+   "femaleName": "Firstblessed…",
+   "owned": 33.0,
+   "rarity": "Common"
+  },
+  {
+   "id": 441,
+   "name": "…Of Stranger Shadow",
+   "femaleName": "…Of Stranger Shadow",
+   "owned": 29.7,
+   "rarity": "Rare"
+  },
+  {
+   "id": 442,
+   "name": "Farcaller…",
+   "femaleName": "Farcaller…",
+   "owned": 33.4,
+   "rarity": "Common"
+  },
+  {
+   "id": 443,
+   "name": "Knower of Twin Worlds…",
+   "femaleName": "Knower of Twin Worlds…",
+   "owned": 29.2,
+   "rarity": "Rare"
+  },
+  {
+   "id": 444,
+   "name": "Shadow of the Other…",
+   "femaleName": "Shadow of the Other…",
+   "owned": 27.1,
+   "rarity": "Rare"
+  },
+  {
+   "id": 445,
+   "name": "…The Boundless Dark",
+   "femaleName": "…The Boundless Dark",
+   "owned": 35.0,
+   "rarity": "Common"
+  },
+  {
+   "id": 446,
+   "name": "…The Shot Heard Across Worlds",
+   "femaleName": "…The Shot Heard Across Worlds",
+   "owned": 30.2,
+   "rarity": "Common"
+  },
+  {
+   "id": 447,
+   "name": "Distant Stargazer…",
+   "femaleName": "Distant Stargazer…",
+   "owned": 27.4,
+   "rarity": "Rare"
+  },
+  {
+   "id": 448,
+   "name": "Dualistic Duelist…",
+   "femaleName": "Dualistic Duelist…",
+   "owned": 33.2,
+   "rarity": "Common"
+  },
+  {
+   "id": 449,
+   "name": "Samurai in a Strange Land…",
+   "femaleName": "Samurai in a Strange Land…",
+   "owned": 29.6,
+   "rarity": "Rare"
+  },
+  {
+   "id": 450,
+   "name": "Wandering Vanguard…",
+   "femaleName": "Wandering Vanguard…",
+   "owned": 33.4,
+   "rarity": "Common"
+  },
+  {
+   "id": 451,
+   "name": "Riftdancer…",
+   "femaleName": "Riftdancer…",
+   "owned": 32.8,
+   "rarity": "Common"
+  },
+  {
+   "id": 452,
+   "name": "Otherworld Smith…",
+   "femaleName": "Otherworld Smith…",
+   "owned": 30.5,
+   "rarity": "Common"
+  },
+  {
+   "id": 453,
+   "name": "Otherworld Artisan…",
+   "femaleName": "Otherworld Artisan…",
+   "owned": 31.5,
+   "rarity": "Common"
+  },
+  {
+   "id": 454,
+   "name": "Otherworld Apothecary…",
+   "femaleName": "Otherworld Apothecary…",
+   "owned": 30.7,
+   "rarity": "Common"
+  },
+  {
+   "id": 455,
+   "name": "Otherworld Seeker…",
+   "femaleName": "Otherworld Seeker…",
+   "owned": 40.2,
+   "rarity": "Common"
+  },
+  {
+   "id": 456,
+   "name": "Otherworld Angler…",
+   "femaleName": "Otherworld Angler…",
+   "owned": 27.9,
+   "rarity": "Rare"
+  },
+  {
+   "id": 457,
+   "name": "…The Multifaceted",
+   "femaleName": "…The Multifaceted",
+   "owned": 22.8,
+   "rarity": "Rare"
+  },
+  {
+   "id": 458,
+   "name": "Trusted Friend…",
+   "femaleName": "Trusted Friend…",
+   "owned": 15.2,
+   "rarity": "Rare"
+  },
+  {
+   "id": 459,
+   "name": "…The Invisible Hand",
+   "femaleName": "…The Invisible Hand",
+   "owned": 20.8,
+   "rarity": "Rare"
+  },
+  {
+   "id": 460,
+   "name": "Charming Brute…",
+   "femaleName": "Charming Brute…",
+   "owned": 2.5,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 461,
+   "name": "…The Fabulously Feral",
+   "femaleName": "…The Fabulously Feral",
+   "owned": 1.3,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 462,
+   "name": "…Of Unyielding Oath",
+   "femaleName": "…Of Unyielding Oath",
+   "owned": 5.2,
+   "rarity": "Epic"
+  },
+  {
+   "id": 463,
+   "name": "…Of Unyielding Steel",
+   "femaleName": "…Of Unyielding Steel",
+   "owned": 6.4,
+   "rarity": "Epic"
+  },
+  {
+   "id": 464,
+   "name": "…Of Unyielding Principle",
+   "femaleName": "…Of Unyielding Principle",
+   "owned": 4.5,
+   "rarity": "Epic"
+  },
+  {
+   "id": 465,
+   "name": "…Of Unyielding Lealty",
+   "femaleName": "…Of Unyielding Lealty",
+   "owned": 3.9,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 466,
+   "name": "Dungeon Raider…",
+   "femaleName": "Dungeon Raider…",
+   "owned": 55.3,
+   "rarity": "Common"
+  },
+  {
+   "id": 467,
+   "name": "Dungeon Dweller…",
+   "femaleName": "Dungeon Dweller…",
+   "owned": 23.9,
+   "rarity": "Rare"
+  },
+  {
+   "id": 468,
+   "name": "Dungeon Lord…",
+   "femaleName": "Dungeon Lady…",
+   "owned": 1.6,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 469,
+   "name": "Kindred Sword…",
+   "femaleName": "Kindred Sword…",
+   "owned": 6.7,
+   "rarity": "Epic"
+  },
+  {
+   "id": 476,
+   "name": "…Of Virtuous Deeds",
+   "femaleName": "…Of Virtuous Deeds",
+   "owned": 84.4,
+   "rarity": "Common"
+  },
+  {
+   "id": 477,
+   "name": "Kai-Shirr's Best Mate…",
+   "femaleName": "Kai-Shirr's Best Mate…",
+   "owned": 45.2,
+   "rarity": "Common"
+  },
+  {
+   "id": 478,
+   "name": "Honeybee…",
+   "femaleName": "Honeybee…",
+   "owned": 12.9,
+   "rarity": "Rare"
+  },
+  {
+   "id": 479,
+   "name": "Sweet Dreamer…",
+   "femaleName": "Sweet Dreamer…",
+   "owned": 53.2,
+   "rarity": "Common"
+  },
+  {
+   "id": 480,
+   "name": "…The Perfect Legend",
+   "femaleName": "…The Perfect Legend",
+   "owned": 10.0,
+   "rarity": "Rare"
+  },
+  {
+   "id": 481,
+   "name": "Blue to the Bone…",
+   "femaleName": "Blue to the Bone…",
+   "owned": 28.1,
+   "rarity": "Rare"
+  },
+  {
+   "id": 482,
+   "name": "Blue Luminary…",
+   "femaleName": "Blue Luminary…",
+   "owned": 3.5,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 483,
+   "name": "Masked of the Round…",
+   "femaleName": "Masked of the Round…",
+   "owned": 2.6,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 484,
+   "name": "Unbound Blue…",
+   "femaleName": "Unbound Blue…",
+   "owned": 4.8,
+   "rarity": "Epic"
+  },
+  {
+   "id": 485,
+   "name": "Blue Justice…",
+   "femaleName": "Blue Justice…",
+   "owned": 4.0,
+   "rarity": "Epic"
+  },
+  {
+   "id": 486,
+   "name": "…The Battleforged",
+   "femaleName": "…The Battleforged",
+   "owned": 0.6,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 487,
+   "name": "Champion of the Blue…",
+   "femaleName": "Champion of the Blue…",
+   "owned": 4.0,
+   "rarity": "Epic"
+  },
+  {
+   "id": 488,
+   "name": "Saint of the Firmament…",
+   "femaleName": "Saint of the Firmament…",
+   "owned": 1.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 489,
+   "name": "Beatus of the Firmament…",
+   "femaleName": "Beata of the Firmament…",
+   "owned": 4.6,
+   "rarity": "Epic"
+  },
+  {
+   "id": 490,
+   "name": "Frame of the Firmament…",
+   "femaleName": "Frame of the Firmament…",
+   "owned": 2.8,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 491,
+   "name": "Forge of the Firmament…",
+   "femaleName": "Forge of the Firmament…",
+   "owned": 2.7,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 492,
+   "name": "Hammer of the Firmament…",
+   "femaleName": "Hammer of the Firmament…",
+   "owned": 2.7,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 493,
+   "name": "Jewel of the Firmament…",
+   "femaleName": "Jewel of the Firmament…",
+   "owned": 2.6,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 494,
+   "name": "Knife of the Firmament…",
+   "femaleName": "Knife of the Firmament…",
+   "owned": 2.6,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 495,
+   "name": "Weave of the Firmament…",
+   "femaleName": "Weave of the Firmament…",
+   "owned": 2.6,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 496,
+   "name": "Panacea of the Firmament…",
+   "femaleName": "Panacea of the Firmament…",
+   "owned": 2.7,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 497,
+   "name": "Pan of the Firmament…",
+   "femaleName": "Pan of the Firmament…",
+   "owned": 2.7,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 498,
+   "name": "Pick of the Firmament…",
+   "femaleName": "Pick of the Firmament…",
+   "owned": 2.2,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 499,
+   "name": "Hatchet of the Firmament…",
+   "femaleName": "Hatchet of the Firmament…",
+   "owned": 2.2,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 500,
+   "name": "Rod of the Firmament…",
+   "femaleName": "Rod of the Firmament…",
+   "owned": 2.6,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 501,
+   "name": "…The Hand of Creation",
+   "femaleName": "…The Hand of Creation",
+   "owned": 2.4,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 502,
+   "name": "Divine Provider…",
+   "femaleName": "Divine Provider…",
+   "owned": 1.9,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 503,
+   "name": "…The Nest's Own Carpenter",
+   "femaleName": "…The Nest's Own Carpenter",
+   "owned": 2.0,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 504,
+   "name": "…The Nest's Own Blacksmith",
+   "femaleName": "…The Nest's Own Blacksmith",
+   "owned": 1.9,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 505,
+   "name": "…The Nest's Own Armorer",
+   "femaleName": "…The Nest's Own Armorer",
+   "owned": 1.8,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 506,
+   "name": "…The Nest's Own Goldsmith",
+   "femaleName": "…The Nest's Own Goldsmith",
+   "owned": 1.9,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 507,
+   "name": "…The Nest's Own Leatherworker",
+   "femaleName": "…The Nest's Own Leatherworker",
+   "owned": 1.8,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 508,
+   "name": "…The Nest's Own Weaver",
+   "femaleName": "…The Nest's Own Weaver",
+   "owned": 1.8,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 509,
+   "name": "…The Nest's Own Alchemist",
+   "femaleName": "…The Nest's Own Alchemist",
+   "owned": 1.8,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 510,
+   "name": "…The Nest's Own Culinarian",
+   "femaleName": "…The Nest's Own Culinarian",
+   "owned": 1.8,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 511,
+   "name": "…The Nest's Own Miner",
+   "femaleName": "…The Nest's Own Miner",
+   "owned": 1.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 512,
+   "name": "…The Nest's Own Botanist",
+   "femaleName": "…The Nest's Own Botanist",
+   "owned": 1.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 513,
+   "name": "…The Nest's Own Fisher",
+   "femaleName": "…The Nest's Own Fisher",
+   "owned": 1.5,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 514,
+   "name": "Fortune's Favored Kupo…",
+   "femaleName": "Fortune's Favored Kupo…",
+   "owned": 3.5,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 515,
+   "name": "Ocean Fisher…",
+   "femaleName": "Ocean Fisher…",
+   "owned": 9.1,
+   "rarity": "Epic"
+  },
+  {
+   "id": 516,
+   "name": "Octopus Traveler…",
+   "femaleName": "Octopus Traveler…",
+   "owned": 2.1,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 517,
+   "name": "Shark Hunter…",
+   "femaleName": "Shark Hunter…",
+   "owned": 2.0,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 518,
+   "name": "Jellyfish Fanatic…",
+   "femaleName": "Jellyfish Fanatic…",
+   "owned": 2.5,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 519,
+   "name": "Sea Dragoon…",
+   "femaleName": "Sea Dragoon…",
+   "owned": 2.4,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 520,
+   "name": "Echo of a Fallen Star…",
+   "femaleName": "Echo of a Fallen Star…",
+   "owned": 83.8,
+   "rarity": "Common"
+  },
+  {
+   "id": 521,
+   "name": "Ronkan Historian…",
+   "femaleName": "Ronkan Historian…",
+   "owned": 36.6,
+   "rarity": "Common"
+  },
+  {
+   "id": 522,
+   "name": "A Dragon's Best Friend…",
+   "femaleName": "A Dragon's Best Friend…",
+   "owned": 42.7,
+   "rarity": "Common"
+  },
+  {
+   "id": 523,
+   "name": "Tinker Tutor…",
+   "femaleName": "Tinker Tutor…",
+   "owned": 9.6,
+   "rarity": "Epic"
+  },
+  {
+   "id": 524,
+   "name": "Partner in Teatime…",
+   "femaleName": "Partner in Teatime…",
+   "owned": 26.5,
+   "rarity": "Rare"
+  },
+  {
+   "id": 525,
+   "name": "Vrai Ami…",
+   "femaleName": "Vraie Amie…",
+   "owned": 9.6,
+   "rarity": "Epic"
+  },
+  {
+   "id": 526,
+   "name": "Tank Technician…",
+   "femaleName": "Tank Technician…",
+   "owned": 43.1,
+   "rarity": "Common"
+  },
+  {
+   "id": 527,
+   "name": "Shepherd to the Stars…",
+   "femaleName": "Shepherd to the Stars…",
+   "owned": 83.2,
+   "rarity": "Common"
+  },
+  {
+   "id": 528,
+   "name": "Featherfall's Finest Carpenter…",
+   "femaleName": "Featherfall's Finest Carpenter…",
+   "owned": 1.6,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 529,
+   "name": "Featherfall's Finest Blacksmith…",
+   "femaleName": "Featherfall's Finest Blacksmith…",
+   "owned": 1.6,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 530,
+   "name": "Featherfall's Finest Armorer…",
+   "femaleName": "Featherfall's Finest Armorer…",
+   "owned": 1.5,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 531,
+   "name": "Featherfall's Finest Goldsmith…",
+   "femaleName": "Featherfall's Finest Goldsmith…",
+   "owned": 1.5,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 532,
+   "name": "Featherfall's Finest Leatherworker…",
+   "femaleName": "Featherfall's Finest Leatherworker…",
+   "owned": 1.5,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 533,
+   "name": "Featherfall's Finest Weaver…",
+   "femaleName": "Featherfall's Finest Weaver…",
+   "owned": 1.5,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 534,
+   "name": "Featherfall's Finest Alchemist…",
+   "femaleName": "Featherfall's Finest Alchemist…",
+   "owned": 1.6,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 535,
+   "name": "Featherfall's Finest Culinarian…",
+   "femaleName": "Featherfall's Finest Culinarian…",
+   "owned": 1.6,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 536,
+   "name": "Featherfall's Finest Miner…",
+   "femaleName": "Featherfall's Finest Miner…",
+   "owned": 1.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 537,
+   "name": "Featherfall's Finest Botanist…",
+   "femaleName": "Featherfall's Finest Botanist…",
+   "owned": 1.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 538,
+   "name": "Featherfall's Finest Fisher…",
+   "femaleName": "Featherfall's Finest Fisher…",
+   "owned": 1.5,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 539,
+   "name": "…The Decisive Blow",
+   "femaleName": "…The Decisive Blow",
+   "owned": 2.8,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 540,
+   "name": "Skirmisher…",
+   "femaleName": "Skirmisher…",
+   "owned": 19.0,
+   "rarity": "Rare"
+  },
+  {
+   "id": 541,
+   "name": "Siege Liege…",
+   "femaleName": "Siege Liege…",
+   "owned": 3.3,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 542,
+   "name": "Gabriel's Downfall…",
+   "femaleName": "Gabriel's Downfall…",
+   "owned": 3.7,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 543,
+   "name": "Queller of Beasts…",
+   "femaleName": "Queller of Beasts…",
+   "owned": 2.6,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 544,
+   "name": "…The Death of Flame",
+   "femaleName": "…The Death of Flame",
+   "owned": 3.5,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 545,
+   "name": "Sword of the South…",
+   "femaleName": "Sword of the South…",
+   "owned": 2.4,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 546,
+   "name": "Guardian Angel…",
+   "femaleName": "Guardian Angel…",
+   "owned": 8.8,
+   "rarity": "Epic"
+  },
+  {
+   "id": 547,
+   "name": "Saint of the Firmament…",
+   "femaleName": "Saint of the Firmament…",
+   "owned": 1.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 548,
+   "name": "Beatus of the Firmament…",
+   "femaleName": "Beata of the Firmament…",
+   "owned": 5.4,
+   "rarity": "Epic"
+  },
+  {
+   "id": 549,
+   "name": "Writer of Histories…",
+   "femaleName": "Writer of Histories…",
+   "owned": 82.6,
+   "rarity": "Common"
+  },
+  {
+   "id": 550,
+   "name": "…Of the Truest Blue",
+   "femaleName": "…Of the Truest Blue",
+   "owned": 5.8,
+   "rarity": "Epic"
+  },
+  {
+   "id": 551,
+   "name": "Blue Ranger…",
+   "femaleName": "Blue Ranger…",
+   "owned": 1.8,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 552,
+   "name": "…The Azure and Omega",
+   "femaleName": "…The Azure and Omega",
+   "owned": 1.4,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 553,
+   "name": "Balloon Catcher…",
+   "femaleName": "Balloon Catcher…",
+   "owned": 2.3,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 554,
+   "name": "Deadliest Catcher…",
+   "femaleName": "Deadliest Catcher…",
+   "owned": 2.1,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 555,
+   "name": "Manta Maniac…",
+   "femaleName": "Manta Maniac…",
+   "owned": 2.4,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 556,
+   "name": "World-class Troller…",
+   "femaleName": "World-class Troller…",
+   "owned": 1.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 557,
+   "name": "Saint of the Firmament…",
+   "femaleName": "Saint of the Firmament…",
+   "owned": 1.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 558,
+   "name": "Beatus of the Firmament…",
+   "femaleName": "Beata of the Firmament…",
+   "owned": 5.7,
+   "rarity": "Epic"
+  },
+  {
+   "id": 559,
+   "name": "Tournament Leader…",
+   "femaleName": "Tournament Leader…",
+   "owned": 1.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 560,
+   "name": "Secret Finder…",
+   "femaleName": "Secret Finder…",
+   "owned": 53.8,
+   "rarity": "Common"
+  },
+  {
+   "id": 561,
+   "name": "Secret Keeper…",
+   "femaleName": "Secret Keeper…",
+   "owned": 22.8,
+   "rarity": "Rare"
+  },
+  {
+   "id": 562,
+   "name": "Gaolbreaker…",
+   "femaleName": "Gaolbreaker…",
+   "owned": 0.5,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 563,
+   "name": "Master of the Sea…",
+   "femaleName": "Master of the Sea…",
+   "owned": 5.1,
+   "rarity": "Epic"
+  },
+  {
+   "id": 564,
+   "name": "Delubrum Delver…",
+   "femaleName": "Delubrum Delver…",
+   "owned": 2.5,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 565,
+   "name": "…The Risensung Carpenter",
+   "femaleName": "…The Risensung Carpenter",
+   "owned": 3.4,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 566,
+   "name": "…The Risensung Blacksmith",
+   "femaleName": "…The Risensung Blacksmith",
+   "owned": 3.2,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 567,
+   "name": "…The Risensung Armorer",
+   "femaleName": "…The Risensung Armorer",
+   "owned": 3.1,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 568,
+   "name": "…The Risensung Goldsmith",
+   "femaleName": "…The Risensung Goldsmith",
+   "owned": 3.0,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 569,
+   "name": "…The Risensung Leatherworker",
+   "femaleName": "…The Risensung Leatherworker",
+   "owned": 2.9,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 570,
+   "name": "…The Risensung Weaver",
+   "femaleName": "…The Risensung Weaver",
+   "owned": 3.0,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 571,
+   "name": "…The Risensung Alchemist",
+   "femaleName": "…The Risensung Alchemist",
+   "owned": 3.2,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 572,
+   "name": "…The Risensung Culinarian",
+   "femaleName": "…The Risensung Culinarian",
+   "owned": 3.2,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 573,
+   "name": "…The Risensung Miner",
+   "femaleName": "…The Risensung Miner",
+   "owned": 2.4,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 574,
+   "name": "…The Risensung Botanist",
+   "femaleName": "…The Risensung Botanist",
+   "owned": 2.3,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 575,
+   "name": "…The Risensung Fisher",
+   "femaleName": "…The Risensung Fisher",
+   "owned": 3.1,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 576,
+   "name": "Jack of All Cards…",
+   "femaleName": "Jack of All Cards…",
+   "owned": 8.9,
+   "rarity": "Epic"
+  },
+  {
+   "id": 577,
+   "name": "Speed Demon…",
+   "femaleName": "Speed Demon…",
+   "owned": 22.0,
+   "rarity": "Rare"
+  },
+  {
+   "id": 578,
+   "name": "…The Indefatigable",
+   "femaleName": "…The Indefatigable",
+   "owned": 3.2,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 579,
+   "name": "Lord of Far Waters…",
+   "femaleName": "Lady of Far Waters…",
+   "owned": 2.5,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 580,
+   "name": "Big Fish…",
+   "femaleName": "Big Fish…",
+   "owned": 2.4,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 581,
+   "name": "Charlemend's Angel…",
+   "femaleName": "Charlemend's Angel…",
+   "owned": 34.0,
+   "rarity": "Common"
+  },
+  {
+   "id": 582,
+   "name": "Lifesaver…",
+   "femaleName": "Lifesaver…",
+   "owned": 8.7,
+   "rarity": "Epic"
+  },
+  {
+   "id": 583,
+   "name": "Dawn Treader…",
+   "femaleName": "Dawn Treader…",
+   "owned": 81.7,
+   "rarity": "Common"
+  },
+  {
+   "id": 584,
+   "name": "Witness to the Dark Apocalypse…",
+   "femaleName": "Witness to the Dark Apocalypse…",
+   "owned": 21.9,
+   "rarity": "Rare"
+  },
+  {
+   "id": 585,
+   "name": "Dalriada Raider…",
+   "femaleName": "Dalriada Raider…",
+   "owned": 2.4,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 586,
+   "name": "…The Hypertuned",
+   "femaleName": "…The Hypertuned",
+   "owned": 1.7,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 587,
+   "name": "Commander Conqueror…",
+   "femaleName": "Commander Conqueror…",
+   "owned": 2.1,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 588,
+   "name": "Lyon Tamer…",
+   "femaleName": "Lyon Tamer…",
+   "owned": 1.8,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 589,
+   "name": "Hero of Zadnor…",
+   "femaleName": "Hero of Zadnor…",
+   "owned": 1.6,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 590,
+   "name": "Gunnhildr's Blade…",
+   "femaleName": "Gunnhildr's Blade…",
+   "owned": 1.5,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 591,
+   "name": "…The Emblazoned",
+   "femaleName": "…The Emblazoned",
+   "owned": 2.5,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 592,
+   "name": "Queen's Elect…",
+   "femaleName": "Queen's Elect…",
+   "owned": 38.4,
+   "rarity": "Common"
+  },
+  {
+   "id": 593,
+   "name": "At War's Horizon…",
+   "femaleName": "At War's Horizon…",
+   "owned": 30.1,
+   "rarity": "Common"
+  },
+  {
+   "id": 594,
+   "name": "At Magic's Horizon…",
+   "femaleName": "At Magic's Horizon…",
+   "owned": 33.4,
+   "rarity": "Common"
+  },
+  {
+   "id": 595,
+   "name": "At Art's Horizon…",
+   "femaleName": "At Art's Horizon…",
+   "owned": 44.7,
+   "rarity": "Common"
+  },
+  {
+   "id": 596,
+   "name": "At Land's Horizon…",
+   "femaleName": "At Land's Horizon…",
+   "owned": 47.1,
+   "rarity": "Common"
+  },
+  {
+   "id": 597,
+   "name": "Magus Resister…",
+   "femaleName": "Magus Resister…",
+   "owned": 78.7,
+   "rarity": "Common"
+  },
+  {
+   "id": 598,
+   "name": "Moonwalker…",
+   "femaleName": "Moonwalker…",
+   "owned": 78.0,
+   "rarity": "Common"
+  },
+  {
+   "id": 599,
+   "name": "Lightingway…",
+   "femaleName": "Lightingway…",
+   "owned": 77.7,
+   "rarity": "Common"
+  },
+  {
+   "id": 600,
+   "name": "Vrtra's Valiant…",
+   "femaleName": "Vrtra's Valiant…",
+   "owned": 77.4,
+   "rarity": "Common"
+  },
+  {
+   "id": 601,
+   "name": "Elpiphoros…",
+   "femaleName": "Elpiphoros…",
+   "owned": 77.0,
+   "rarity": "Common"
+  },
+  {
+   "id": 602,
+   "name": "Hope's Legacy…",
+   "femaleName": "Hope's Legacy…",
+   "owned": 76.7,
+   "rarity": "Common"
+  },
+  {
+   "id": 603,
+   "name": "Endwalker…",
+   "femaleName": "Endwalker…",
+   "owned": 76.4,
+   "rarity": "Common"
+  },
+  {
+   "id": 604,
+   "name": "Lemures…",
+   "femaleName": "Lemures…",
+   "owned": 54.7,
+   "rarity": "Common"
+  },
+  {
+   "id": 605,
+   "name": "…The Sagacious",
+   "femaleName": "…The Sagacious",
+   "owned": 48.0,
+   "rarity": "Common"
+  },
+  {
+   "id": 606,
+   "name": "Erudite Smith…",
+   "femaleName": "Erudite Smith…",
+   "owned": 26.3,
+   "rarity": "Rare"
+  },
+  {
+   "id": 607,
+   "name": "Erudite Artisan…",
+   "femaleName": "Erudite Artisan…",
+   "owned": 26.5,
+   "rarity": "Rare"
+  },
+  {
+   "id": 608,
+   "name": "Erudite Apothecary…",
+   "femaleName": "Erudite Apothecary…",
+   "owned": 26.4,
+   "rarity": "Rare"
+  },
+  {
+   "id": 609,
+   "name": "Erudite Seeker…",
+   "femaleName": "Erudite Seeker…",
+   "owned": 32.9,
+   "rarity": "Common"
+  },
+  {
+   "id": 610,
+   "name": "Erudite Angler…",
+   "femaleName": "Erudite Angler…",
+   "owned": 23.8,
+   "rarity": "Rare"
+  },
+  {
+   "id": 611,
+   "name": "Honorary Academic…",
+   "femaleName": "Honorary Academic…",
+   "owned": 19.8,
+   "rarity": "Rare"
+  },
+  {
+   "id": 612,
+   "name": "…The Seventh Dawn",
+   "femaleName": "…The Seventh Dawn",
+   "owned": 9.5,
+   "rarity": "Epic"
+  },
+  {
+   "id": 613,
+   "name": "…Of Unbreakable Oath",
+   "femaleName": "…Of Unbreakable Oath",
+   "owned": 3.2,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 614,
+   "name": "…Of Unbreakable Steel",
+   "femaleName": "…Of Unbreakable Steel",
+   "owned": 4.0,
+   "rarity": "Epic"
+  },
+  {
+   "id": 615,
+   "name": "…Of Unbreakable Principle",
+   "femaleName": "…Of Unbreakable Principle",
+   "owned": 2.7,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 616,
+   "name": "…Of Unbreakable Lealty",
+   "femaleName": "…Of Unbreakable Lealty",
+   "owned": 2.4,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 617,
+   "name": "Gleaning Machine…",
+   "femaleName": "Gleaning Machine…",
+   "owned": 2.8,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 618,
+   "name": "…The Keen",
+   "femaleName": "…The Keen",
+   "owned": 1.2,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 619,
+   "name": "…The Excruciatingly Excited",
+   "femaleName": "…The Excruciatingly Excited",
+   "owned": 50.2,
+   "rarity": "Common"
+  },
+  {
+   "id": 620,
+   "name": "…On the Hype Tron",
+   "femaleName": "…On the Hype Tron",
+   "owned": 27.3,
+   "rarity": "Rare"
+  },
+  {
+   "id": 621,
+   "name": "Lunaire Riche…",
+   "femaleName": "Lunaire Riche…",
+   "owned": 1.8,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 622,
+   "name": "Patron of the Fates…",
+   "femaleName": "Patron of the Fates…",
+   "owned": 23.2,
+   "rarity": "Rare"
+  },
+  {
+   "id": 623,
+   "name": "…The Arbiter",
+   "femaleName": "…The Arbiter",
+   "owned": 0.7,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 624,
+   "name": "Bronze Bearer…",
+   "femaleName": "Bronze Bearer…",
+   "owned": 13.9,
+   "rarity": "Rare"
+  },
+  {
+   "id": 625,
+   "name": "Silver Bearer…",
+   "femaleName": "Silver Bearer…",
+   "owned": 9.6,
+   "rarity": "Epic"
+  },
+  {
+   "id": 626,
+   "name": "Gold Bearer…",
+   "femaleName": "Gold Bearer…",
+   "owned": 7.5,
+   "rarity": "Epic"
+  },
+  {
+   "id": 627,
+   "name": "Platinum Bearer…",
+   "femaleName": "Platinum Bearer…",
+   "owned": 5.2,
+   "rarity": "Epic"
+  },
+  {
+   "id": 628,
+   "name": "Diamond Bearer…",
+   "femaleName": "Diamond Bearer…",
+   "owned": 3.9,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 629,
+   "name": "Crystal Keeper…",
+   "femaleName": "Crystal Keeper…",
+   "owned": 2.8,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 630,
+   "name": "…Of the Final Conflict",
+   "femaleName": "…Of the Final Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 631,
+   "name": "…Of the Endless Conflict",
+   "femaleName": "…Of the Endless Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 632,
+   "name": "…Of the Rising Conflict",
+   "femaleName": "…Of the Rising Conflict",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 633,
+   "name": "Hippo Hero…",
+   "femaleName": "Hippo Hero…",
+   "owned": 43.4,
+   "rarity": "Common"
+  },
+  {
+   "id": 634,
+   "name": "Ami d'Améliance…",
+   "femaleName": "Amie d'Améliance…",
+   "owned": 42.2,
+   "rarity": "Common"
+  },
+  {
+   "id": 635,
+   "name": "Academic Advocate…",
+   "femaleName": "Academic Advocate…",
+   "owned": 8.1,
+   "rarity": "Epic"
+  },
+  {
+   "id": 636,
+   "name": "…The Heavens' Legend",
+   "femaleName": "…The Heavens' Legend",
+   "owned": 6.1,
+   "rarity": "Epic"
+  },
+  {
+   "id": 637,
+   "name": "Newfound Adventurer…",
+   "femaleName": "Newfound Adventurer…",
+   "owned": 71.4,
+   "rarity": "Common"
+  },
+  {
+   "id": 638,
+   "name": "Blessed Relief…",
+   "femaleName": "Blessed Relief…",
+   "owned": 24.7,
+   "rarity": "Rare"
+  },
+  {
+   "id": 639,
+   "name": "Makai Samurai…",
+   "femaleName": "Makai Samurai…",
+   "owned": 12.8,
+   "rarity": "Rare"
+  },
+  {
+   "id": 640,
+   "name": "Makai Red Mage…",
+   "femaleName": "Makai Red Mage…",
+   "owned": 12.9,
+   "rarity": "Rare"
+  },
+  {
+   "id": 641,
+   "name": "Makai Gunbreaker…",
+   "femaleName": "Makai Gunbreaker…",
+   "owned": 12.5,
+   "rarity": "Rare"
+  },
+  {
+   "id": 642,
+   "name": "Makai Dancer…",
+   "femaleName": "Makai Dancer…",
+   "owned": 13.8,
+   "rarity": "Rare"
+  },
+  {
+   "id": 643,
+   "name": "Makai Reaper…",
+   "femaleName": "Makai Reaper…",
+   "owned": 13.6,
+   "rarity": "Rare"
+  },
+  {
+   "id": 644,
+   "name": "Makai Sage…",
+   "femaleName": "Makai Sage…",
+   "owned": 14.0,
+   "rarity": "Rare"
+  },
+  {
+   "id": 645,
+   "name": "Sanctuary Seeker…",
+   "femaleName": "Sanctuary Seeker…",
+   "owned": 40.2,
+   "rarity": "Common"
+  },
+  {
+   "id": 646,
+   "name": "Trader of Paradise…",
+   "femaleName": "Trader of Paradise…",
+   "owned": 28.4,
+   "rarity": "Rare"
+  },
+  {
+   "id": 647,
+   "name": "Cieldalaes Connoisseur…",
+   "femaleName": "Cieldalaes Connoisseur…",
+   "owned": 18.9,
+   "rarity": "Rare"
+  },
+  {
+   "id": 648,
+   "name": "Voidbound…",
+   "femaleName": "Voidbound…",
+   "owned": 68.5,
+   "rarity": "Common"
+  },
+  {
+   "id": 649,
+   "name": "…Of the Final Conflict",
+   "femaleName": "…Of the Final Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 650,
+   "name": "…Of the Endless Conflict",
+   "femaleName": "…Of the Endless Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 651,
+   "name": "…Of the Rising Conflict",
+   "femaleName": "…Of the Rising Conflict",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 652,
+   "name": "…Of the Final Conflict",
+   "femaleName": "…Of the Final Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 653,
+   "name": "…Of the Endless Conflict",
+   "femaleName": "…Of the Endless Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 654,
+   "name": "…Of the Rising Conflict",
+   "femaleName": "…Of the Rising Conflict",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 655,
+   "name": "Barista at the End of the Universe…",
+   "femaleName": "Barista at the End of the Universe…",
+   "owned": 37.3,
+   "rarity": "Common"
+  },
+  {
+   "id": 656,
+   "name": "Sultana's Shadow…",
+   "femaleName": "Sultana's Shadow…",
+   "owned": 18.9,
+   "rarity": "Rare"
+  },
+  {
+   "id": 657,
+   "name": "Infamy of Sil'dih…",
+   "femaleName": "Infamy of Sil'dih…",
+   "owned": 2.1,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 658,
+   "name": "Fiendslayer…",
+   "femaleName": "Fiendslayer…",
+   "owned": 65.4,
+   "rarity": "Common"
+  },
+  {
+   "id": 659,
+   "name": "Leaf Whisperer…",
+   "femaleName": "Leaf Whisperer…",
+   "owned": 33.9,
+   "rarity": "Common"
+  },
+  {
+   "id": 660,
+   "name": "Man-maker…",
+   "femaleName": "Man-maker…",
+   "owned": 6.6,
+   "rarity": "Epic"
+  },
+  {
+   "id": 661,
+   "name": "Duskfall…",
+   "femaleName": "Duskfall…",
+   "owned": 28.2,
+   "rarity": "Rare"
+  },
+  {
+   "id": 662,
+   "name": "True Steel…",
+   "femaleName": "True Steel…",
+   "owned": 7.9,
+   "rarity": "Epic"
+  },
+  {
+   "id": 663,
+   "name": "Once and Future King…",
+   "femaleName": "Once and Future Queen…",
+   "owned": 1.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 664,
+   "name": "…The Accursed",
+   "femaleName": "…The Accursed",
+   "owned": 0.2,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 665,
+   "name": "Sovereign Hero…",
+   "femaleName": "Sovereign Hero…",
+   "owned": 3.5,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 666,
+   "name": "Dreaming Worker…",
+   "femaleName": "Dreaming Worker…",
+   "owned": 33.8,
+   "rarity": "Common"
+  },
+  {
+   "id": 667,
+   "name": "…The Alpha Legend",
+   "femaleName": "…The Alpha Legend",
+   "owned": 4.3,
+   "rarity": "Epic"
+  },
+  {
+   "id": 668,
+   "name": "Agonistes…",
+   "femaleName": "Agonistes…",
+   "owned": 41.8,
+   "rarity": "Common"
+  },
+  {
+   "id": 669,
+   "name": "Gymnasiarch…",
+   "femaleName": "Gymnasiarch…",
+   "owned": 21.1,
+   "rarity": "Rare"
+  },
+  {
+   "id": 670,
+   "name": "Olympian…",
+   "femaleName": "Olympian…",
+   "owned": 0.8,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 671,
+   "name": "…Of the Final Conflict",
+   "femaleName": "…Of the Final Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 672,
+   "name": "…Of the Endless Conflict",
+   "femaleName": "…Of the Endless Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 673,
+   "name": "…Of the Rising Conflict",
+   "femaleName": "…Of the Rising Conflict",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 674,
+   "name": "…Of the Final Conflict",
+   "femaleName": "…Of the Final Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 675,
+   "name": "…Of the Endless Conflict",
+   "femaleName": "…Of the Endless Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 676,
+   "name": "…Of the Rising Conflict",
+   "femaleName": "…Of the Rising Conflict",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 677,
+   "name": "Throneshaker…",
+   "femaleName": "Throneshaker…",
+   "owned": 62.2,
+   "rarity": "Common"
+  },
+  {
+   "id": 678,
+   "name": "Wolf of Easy Street…",
+   "femaleName": "Wolf of Easy Street…",
+   "owned": 16.7,
+   "rarity": "Rare"
+  },
+  {
+   "id": 679,
+   "name": "Doom of the Deep…",
+   "femaleName": "Doom of the Deep…",
+   "owned": 3.6,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 680,
+   "name": "Sea Comber…",
+   "femaleName": "Sea Comber…",
+   "owned": 1.5,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 681,
+   "name": "Squidzure Dragoon…",
+   "femaleName": "Squidzure Dragoon…",
+   "owned": 1.5,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 682,
+   "name": "Shrimp Mariner…",
+   "femaleName": "Shrimp Mariner…",
+   "owned": 1.4,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 683,
+   "name": "…Of the Final Conflict",
+   "femaleName": "…Of the Final Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 684,
+   "name": "…Of the Endless Conflict",
+   "femaleName": "…Of the Endless Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 685,
+   "name": "…Of the Rising Conflict",
+   "femaleName": "…Of the Rising Conflict",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 686,
+   "name": "…Of the Final Conflict",
+   "femaleName": "…Of the Final Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 687,
+   "name": "…Of the Endless Conflict",
+   "femaleName": "…Of the Endless Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 688,
+   "name": "…Of the Rising Conflict",
+   "femaleName": "…Of the Rising Conflict",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 689,
+   "name": "CCRC 2023 Champion…",
+   "femaleName": "CCRC 2023 Champion…",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 690,
+   "name": "CCRC 2023 Finalist…",
+   "femaleName": "CCRC 2023 Finalist…",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 691,
+   "name": "CCRC 2023 Ranker…",
+   "femaleName": "CCRC 2023 Ranker…",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 692,
+   "name": "Glitterier than Goldor…",
+   "femaleName": "Glitterier than Goldor…",
+   "owned": 7.5,
+   "rarity": "Epic"
+  },
+  {
+   "id": 693,
+   "name": "Blueblazer…",
+   "femaleName": "Blueblazer…",
+   "owned": 1.2,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 694,
+   "name": "Forbidden Blue…",
+   "femaleName": "Forbidden Blue…",
+   "owned": 0.9,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 695,
+   "name": "Reincarnator…",
+   "femaleName": "Reincarnator…",
+   "owned": 13.1,
+   "rarity": "Rare"
+  },
+  {
+   "id": 696,
+   "name": "Ascendant Ascetic…",
+   "femaleName": "Ascendant Ascetic…",
+   "owned": 1.5,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 697,
+   "name": "Sparrow's Harmony…",
+   "femaleName": "Sparrow's Harmony…",
+   "owned": 11.2,
+   "rarity": "Rare"
+  },
+  {
+   "id": 698,
+   "name": "Force of Nature…",
+   "femaleName": "Force of Nature…",
+   "owned": 2.2,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 699,
+   "name": "Sleepless Scholar…",
+   "femaleName": "Sleepless Scholar…",
+   "owned": 26.4,
+   "rarity": "Rare"
+  },
+  {
+   "id": 700,
+   "name": "The Resourceful…",
+   "femaleName": "The Resourceful…",
+   "owned": 5.5,
+   "rarity": "Epic"
+  },
+  {
+   "id": 701,
+   "name": "The Mandervillous…",
+   "femaleName": "The Mandervillous…",
+   "owned": 40.3,
+   "rarity": "Common"
+  },
+  {
+   "id": 702,
+   "name": "…Of the Relentless Sledge",
+   "femaleName": "…Of the Relentless Sledge",
+   "owned": 5.9,
+   "rarity": "Epic"
+  },
+  {
+   "id": 703,
+   "name": "…Of the Keen Hatchet",
+   "femaleName": "…Of the Keen Hatchet",
+   "owned": 7.1,
+   "rarity": "Epic"
+  },
+  {
+   "id": 704,
+   "name": "…Of the Irresistible Lure",
+   "femaleName": "…Of the Irresistible Lure",
+   "owned": 2.7,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 705,
+   "name": "Wavewalker…",
+   "femaleName": "Wavewalker…",
+   "owned": 1.9,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 706,
+   "name": "…The Final Fish",
+   "femaleName": "…The Final Fish",
+   "owned": 1.8,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 707,
+   "name": "Count of Monte Cowrie…",
+   "femaleName": "Countess of Monte Cowrie…",
+   "owned": 24.3,
+   "rarity": "Rare"
+  },
+  {
+   "id": 708,
+   "name": "King Bean…",
+   "femaleName": "Queen Bean…",
+   "owned": 1.2,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 709,
+   "name": "Embraced by Gods…",
+   "femaleName": "Embraced by Gods…",
+   "owned": 46.5,
+   "rarity": "Common"
+  },
+  {
+   "id": 710,
+   "name": "…Of the Twinned Star",
+   "femaleName": "…Of the Twinned Star",
+   "owned": 42.5,
+   "rarity": "Common"
+  },
+  {
+   "id": 711,
+   "name": "Wyrm Whisperer…",
+   "femaleName": "Wyrm Whisperer…",
+   "owned": 7.4,
+   "rarity": "Epic"
+  },
+  {
+   "id": 712,
+   "name": "Growing Light…",
+   "femaleName": "Growing Light…",
+   "owned": 58.5,
+   "rarity": "Common"
+  },
+  {
+   "id": 713,
+   "name": "Sunchaser…",
+   "femaleName": "Sunchaser…",
+   "owned": 54.1,
+   "rarity": "Common"
+  },
+  {
+   "id": 714,
+   "name": "…Of the Final Conflict",
+   "femaleName": "…Of the Final Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 715,
+   "name": "…Of the Endless Conflict",
+   "femaleName": "…Of the Endless Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 716,
+   "name": "…Of the Rising Conflict",
+   "femaleName": "…Of the Rising Conflict",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 717,
+   "name": "…Of the Final Conflict",
+   "femaleName": "…Of the Final Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 718,
+   "name": "…Of the Endless Conflict",
+   "femaleName": "…Of the Endless Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 719,
+   "name": "…Of the Rising Conflict",
+   "femaleName": "…Of the Rising Conflict",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 720,
+   "name": "…Of the Final Conflict",
+   "femaleName": "…Of the Final Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 721,
+   "name": "…Of the Endless Conflict",
+   "femaleName": "…Of the Endless Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 722,
+   "name": "…Of the Rising Conflict",
+   "femaleName": "…Of the Rising Conflict",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 723,
+   "name": "Epic Hero…",
+   "femaleName": "Epic Hero…",
+   "owned": 1.3,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 724,
+   "name": "…The First's Foremost",
+   "femaleName": "…The First's Foremost",
+   "owned": 11.0,
+   "rarity": "Rare"
+  },
+  {
+   "id": 725,
+   "name": "Arbiter of War…",
+   "femaleName": "Arbiter of War…",
+   "owned": 16.8,
+   "rarity": "Rare"
+  },
+  {
+   "id": 726,
+   "name": "Arbiter of Magic…",
+   "femaleName": "Arbiter of Magic…",
+   "owned": 18.5,
+   "rarity": "Rare"
+  },
+  {
+   "id": 727,
+   "name": "Arbiter of the Arts…",
+   "femaleName": "Arbiter of the Arts…",
+   "owned": 27.0,
+   "rarity": "Rare"
+  },
+  {
+   "id": 728,
+   "name": "Arbiter of the Land…",
+   "femaleName": "Arbiter of the Land…",
+   "owned": 27.6,
+   "rarity": "Rare"
+  },
+  {
+   "id": 729,
+   "name": "On the Trail…",
+   "femaleName": "On the Trail…",
+   "owned": 49.2,
+   "rarity": "Common"
+  },
+  {
+   "id": 730,
+   "name": "Herald of Peace…",
+   "femaleName": "Herald of Peace…",
+   "owned": 48.6,
+   "rarity": "Common"
+  },
+  {
+   "id": 731,
+   "name": "Sunforged…",
+   "femaleName": "Sunforged…",
+   "owned": 48.1,
+   "rarity": "Common"
+  },
+  {
+   "id": 732,
+   "name": "Domebreaker…",
+   "femaleName": "Domebreaker…",
+   "owned": 47.5,
+   "rarity": "Common"
+  },
+  {
+   "id": 733,
+   "name": "Knight of Alexandria…",
+   "femaleName": "Knight of Alexandria…",
+   "owned": 47.2,
+   "rarity": "Common"
+  },
+  {
+   "id": 734,
+   "name": "…Of the New Dawn",
+   "femaleName": "…Of the New Dawn",
+   "owned": 46.7,
+   "rarity": "Common"
+  },
+  {
+   "id": 735,
+   "name": "Twinfang…",
+   "femaleName": "Twinfang…",
+   "owned": 22.8,
+   "rarity": "Rare"
+  },
+  {
+   "id": 736,
+   "name": "Picto Perfect…",
+   "femaleName": "Picto Perfect…",
+   "owned": 21.8,
+   "rarity": "Rare"
+  },
+  {
+   "id": 737,
+   "name": "…Of Countless Alloys",
+   "femaleName": "…Of Countless Alloys",
+   "owned": 14.5,
+   "rarity": "Rare"
+  },
+  {
+   "id": 738,
+   "name": "…Of Countless Crafts",
+   "femaleName": "…Of Countless Crafts",
+   "owned": 14.7,
+   "rarity": "Rare"
+  },
+  {
+   "id": 739,
+   "name": "…Of Countless Concoctions",
+   "femaleName": "…Of Countless Concoctions",
+   "owned": 14.6,
+   "rarity": "Rare"
+  },
+  {
+   "id": 740,
+   "name": "…Of Countless Treasures",
+   "femaleName": "…Of Countless Treasures",
+   "owned": 19.6,
+   "rarity": "Rare"
+  },
+  {
+   "id": 741,
+   "name": "…Of Countless Catches",
+   "femaleName": "…Of Countless Catches",
+   "owned": 13.8,
+   "rarity": "Rare"
+  },
+  {
+   "id": 742,
+   "name": "Goldheart…",
+   "femaleName": "Goldheart…",
+   "owned": 4.3,
+   "rarity": "Epic"
+  },
+  {
+   "id": 743,
+   "name": "…Of Untarnished Oath",
+   "femaleName": "…Of Untarnished Oath",
+   "owned": 1.9,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 744,
+   "name": "…Of Untarnished Steel",
+   "femaleName": "…Of Untarnished Steel",
+   "owned": 2.3,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 745,
+   "name": "…Of Untarnished Principle",
+   "femaleName": "…Of Untarnished Principle",
+   "owned": 1.6,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 746,
+   "name": "…Of Untarnished Lealty",
+   "femaleName": "…Of Untarnished Lealty",
+   "owned": 1.4,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 747,
+   "name": "…Of the Bright Plume",
+   "femaleName": "…Of the Bright Plume",
+   "owned": 1.7,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 748,
+   "name": "Winged Death…",
+   "femaleName": "Winged Death…",
+   "owned": 0.8,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 749,
+   "name": "…Of the Hidden Cenote",
+   "femaleName": "…Of the Hidden Cenote",
+   "owned": 29.3,
+   "rarity": "Rare"
+  },
+  {
+   "id": 750,
+   "name": "…Of the Brotherhood",
+   "femaleName": "…Of the Brotherhood",
+   "owned": 17.1,
+   "rarity": "Rare"
+  },
+  {
+   "id": 751,
+   "name": "…Of Resplendent Depths",
+   "femaleName": "…Of Resplendent Depths",
+   "owned": 1.3,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 752,
+   "name": "Practically Pelupelu…",
+   "femaleName": "Practically Pelupelu…",
+   "owned": 19.8,
+   "rarity": "Rare"
+  },
+  {
+   "id": 753,
+   "name": "…Of the Final Conflict",
+   "femaleName": "…Of the Final Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 754,
+   "name": "…Of the Endless Conflict",
+   "femaleName": "…Of the Endless Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 755,
+   "name": "…Of the Rising Conflict",
+   "femaleName": "…Of the Rising Conflict",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 756,
+   "name": "…Of the Final Conflict",
+   "femaleName": "…Of the Final Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 757,
+   "name": "…Of the Endless Conflict",
+   "femaleName": "…Of the Endless Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 758,
+   "name": "…Of the Rising Conflict",
+   "femaleName": "…Of the Rising Conflict",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 759,
+   "name": "…Of the Final Conflict",
+   "femaleName": "…Of the Final Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 760,
+   "name": "…Of the Endless Conflict",
+   "femaleName": "…Of the Endless Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 761,
+   "name": "…Of the Rising Conflict",
+   "femaleName": "…Of the Rising Conflict",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 762,
+   "name": "Tourist Wrangler…",
+   "femaleName": "Tourist Wrangler…",
+   "owned": 23.5,
+   "rarity": "Rare"
+  },
+  {
+   "id": 763,
+   "name": "Tracklayer…",
+   "femaleName": "Tracklayer…",
+   "owned": 18.4,
+   "rarity": "Rare"
+  },
+  {
+   "id": 764,
+   "name": "Transdimensional Tycoon…",
+   "femaleName": "Transdimensional Tycoon…",
+   "owned": 3.3,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 765,
+   "name": "…Of Neon Horizons",
+   "femaleName": "…Of Neon Horizons",
+   "owned": 37.4,
+   "rarity": "Common"
+  },
+  {
+   "id": 766,
+   "name": "Sweet Justice…",
+   "femaleName": "Sweet Justice…",
+   "owned": 12.6,
+   "rarity": "Rare"
+  },
+  {
+   "id": 767,
+   "name": "Beader of Bonds…",
+   "femaleName": "Beader of Bonds…",
+   "owned": 9.4,
+   "rarity": "Epic"
+  },
+  {
+   "id": 768,
+   "name": "Genesis of Legends…",
+   "femaleName": "Genesis of Legends…",
+   "owned": 4.3,
+   "rarity": "Epic"
+  },
+  {
+   "id": 769,
+   "name": "…Of the Final Conflict",
+   "femaleName": "…Of the Final Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 770,
+   "name": "…Of the Endless Conflict",
+   "femaleName": "…Of the Endless Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 771,
+   "name": "…Of the Rising Conflict",
+   "femaleName": "…Of the Rising Conflict",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 772,
+   "name": "…Of the Shining Scale",
+   "femaleName": "…Of the Shining Scale",
+   "owned": 13.9,
+   "rarity": "Rare"
+  },
+  {
+   "id": 773,
+   "name": "Seeker of Eternity…",
+   "femaleName": "Seeker of Eternity…",
+   "owned": 32.6,
+   "rarity": "Common"
+  },
+  {
+   "id": 774,
+   "name": "Random Encounter…",
+   "femaleName": "Random Encounter…",
+   "owned": 1.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 775,
+   "name": "Knower of Fates…",
+   "femaleName": "Knower of Fates…",
+   "owned": 4.2,
+   "rarity": "Epic"
+  },
+  {
+   "id": 776,
+   "name": "Infamy of Blood…",
+   "femaleName": "Infamy of Blood…",
+   "owned": 0.3,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 777,
+   "name": "Dead Man's Tale…",
+   "femaleName": "Dead Man's Tale…",
+   "owned": 2.6,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 778,
+   "name": "King Among Castaways…",
+   "femaleName": "Queen Among Castaways…",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 779,
+   "name": "Persistent Pal…",
+   "femaleName": "Persistent Pal…",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 780,
+   "name": "Bunny-blessed…",
+   "femaleName": "Bunny-blessed…",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 781,
+   "name": "Ready for Liftoff…",
+   "femaleName": "Ready for Liftoff…",
+   "owned": 0.4,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 782,
+   "name": "Framer of Stars…",
+   "femaleName": "Framer of Stars…",
+   "owned": 1.2,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 783,
+   "name": "Temperer of Stars…",
+   "femaleName": "Temperer of Stars…",
+   "owned": 1.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 784,
+   "name": "Forger of Stars…",
+   "femaleName": "Forger of Stars…",
+   "owned": 1.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 785,
+   "name": "Caster of Stars…",
+   "femaleName": "Caster of Stars…",
+   "owned": 1.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 786,
+   "name": "Stitcher of Stars…",
+   "femaleName": "Stitcher of Stars…",
+   "owned": 1.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 787,
+   "name": "Weaver of Stars…",
+   "femaleName": "Weaver of Stars…",
+   "owned": 1.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 788,
+   "name": "Sublimator of Stars…",
+   "femaleName": "Sublimator of Stars…",
+   "owned": 1.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 789,
+   "name": "Taster of Stars…",
+   "femaleName": "Taster of Stars…",
+   "owned": 1.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 790,
+   "name": "Excavator of Stars…",
+   "femaleName": "Excavator of Stars…",
+   "owned": 1.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 791,
+   "name": "Plucker of Stars…",
+   "femaleName": "Plucker of Stars…",
+   "owned": 1.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 792,
+   "name": "Angler of Stars…",
+   "femaleName": "Angler of Stars…",
+   "owned": 1.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 793,
+   "name": "Starlighter…",
+   "femaleName": "Starlighter…",
+   "owned": 0.9,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 794,
+   "name": "Starfinder…",
+   "femaleName": "Starfinder…",
+   "owned": 0.9,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 795,
+   "name": "Wisher upon Stars…",
+   "femaleName": "Wisher upon Stars…",
+   "owned": 1.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 796,
+   "name": "Overemployed…",
+   "femaleName": "Overemployed…",
+   "owned": 7.0,
+   "rarity": "Epic"
+  },
+  {
+   "id": 797,
+   "name": "…Of the Final Conflict",
+   "femaleName": "…Of the Final Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 798,
+   "name": "…Of the Endless Conflict",
+   "femaleName": "…Of the Endless Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 799,
+   "name": "…Of the Rising Conflict",
+   "femaleName": "…Of the Rising Conflict",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 800,
+   "name": "…Of the Final Conflict",
+   "femaleName": "…Of the Final Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 801,
+   "name": "…Of the Endless Conflict",
+   "femaleName": "…Of the Endless Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 802,
+   "name": "…Of the Rising Conflict",
+   "femaleName": "…Of the Rising Conflict",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 803,
+   "name": "Omega Tier…",
+   "femaleName": "Omega Tier…",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 804,
+   "name": "Ultima Tier…",
+   "femaleName": "Ultima Tier…",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 805,
+   "name": "…The Promise of Tomorrow",
+   "femaleName": "…The Promise of Tomorrow",
+   "owned": 27.4,
+   "rarity": "Rare"
+  },
+  {
+   "id": 806,
+   "name": "…Of High Spirits",
+   "femaleName": "…Of High Spirits",
+   "owned": 11.7,
+   "rarity": "Rare"
+  },
+  {
+   "id": 807,
+   "name": "…Of Neon Nights",
+   "femaleName": "…Of Neon Nights",
+   "owned": 18.1,
+   "rarity": "Rare"
+  },
+  {
+   "id": 808,
+   "name": "Sleepless in Cyberspace…",
+   "femaleName": "Sleepless in Cyberspace…",
+   "owned": 9.8,
+   "rarity": "Epic"
+  },
+  {
+   "id": 809,
+   "name": "…Living the Dream",
+   "femaleName": "…Living the Dream",
+   "owned": 0.5,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 810,
+   "name": "Stellar Astronomer…",
+   "femaleName": "Stellar Astronomer…",
+   "owned": 0.3,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 811,
+   "name": "Devoted Pilgrim…",
+   "femaleName": "Devoted Pilgrim…",
+   "owned": 15.0,
+   "rarity": "Rare"
+  },
+  {
+   "id": 812,
+   "name": "Saint of Sorrows…",
+   "femaleName": "Saint of Sorrows…",
+   "owned": 7.3,
+   "rarity": "Epic"
+  },
+  {
+   "id": 813,
+   "name": "…The Enlightened",
+   "femaleName": "…The Enlightened",
+   "owned": 1.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 814,
+   "name": "Curse Curator…",
+   "femaleName": "Curse Curator…",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 815,
+   "name": "…The First Shadow",
+   "femaleName": "…The First Shadow",
+   "owned": 2.4,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 816,
+   "name": "Grief's Anointed…",
+   "femaleName": "Grief's Anointed…",
+   "owned": 1.2,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 817,
+   "name": "…The Mourner of Light",
+   "femaleName": "…The Mourner of Light",
+   "owned": 1.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 818,
+   "name": "…The White Wraith",
+   "femaleName": "…The White Wraith",
+   "owned": 20.9,
+   "rarity": "Rare"
+  },
+  {
+   "id": 819,
+   "name": "…Of the Final Conflict",
+   "femaleName": "…Of the Final Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 820,
+   "name": "…Of the Endless Conflict",
+   "femaleName": "…Of the Endless Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 821,
+   "name": "…Of the Rising Conflict",
+   "femaleName": "…Of the Rising Conflict",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 822,
+   "name": "…Of the Final Conflict",
+   "femaleName": "…Of the Final Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 823,
+   "name": "…Of the Endless Conflict",
+   "femaleName": "…Of the Endless Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 824,
+   "name": "…Of the Rising Conflict",
+   "femaleName": "…Of the Rising Conflict",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 825,
+   "name": "Peak Performer…",
+   "femaleName": "Peak Performer…",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 826,
+   "name": "CCRC 2026 Champion…",
+   "femaleName": "CCRC 2026 Champion…",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 827,
+   "name": "CCRC 2026 Finalist…",
+   "femaleName": "CCRC 2026 Finalist…",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 828,
+   "name": "CCRC 2026 Ranker…",
+   "femaleName": "CCRC 2026 Ranker…",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 829,
+   "name": "Mistcloak…",
+   "femaleName": "Mistcloak…",
+   "owned": 23.5,
+   "rarity": "Rare"
+  },
+  {
+   "id": 830,
+   "name": "Professional Protagonist…",
+   "femaleName": "Professional Protagonist…",
+   "owned": 6.4,
+   "rarity": "Epic"
+  },
+  {
+   "id": 831,
+   "name": "Literary Cannon…",
+   "femaleName": "Literary Cannon…",
+   "owned": 1.4,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 832,
+   "name": "Gravity Defier…",
+   "femaleName": "Gravity Defier…",
+   "owned": 0.3,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 833,
+   "name": "Designer of Delight…",
+   "femaleName": "Designer of Delight…",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 834,
+   "name": "Interstellar Ambassador…",
+   "femaleName": "Interstellar Ambassador…",
+   "owned": 0.3,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 835,
+   "name": "Star-powered Carpenter…",
+   "femaleName": "Star-powered Carpenter…",
+   "owned": 1.2,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 836,
+   "name": "Star-powered Smith…",
+   "femaleName": "Star-powered Smith…",
+   "owned": 1.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 837,
+   "name": "Star-powered Armorer…",
+   "femaleName": "Star-powered Armorer…",
+   "owned": 1.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 838,
+   "name": "Star-powered Goldsmith…",
+   "femaleName": "Star-powered Goldsmith…",
+   "owned": 1.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 839,
+   "name": "Star-powered Leatherworker…",
+   "femaleName": "Star-powered Leatherworker…",
+   "owned": 1.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 840,
+   "name": "Star-powered Weaver…",
+   "femaleName": "Star-powered Weaver…",
+   "owned": 1.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 841,
+   "name": "Star-powered Alchemist…",
+   "femaleName": "Star-powered Alchemist…",
+   "owned": 1.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 842,
+   "name": "Star-powered Culinarian…",
+   "femaleName": "Star-powered Culinarian…",
+   "owned": 1.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 843,
+   "name": "Star-powered Miner…",
+   "femaleName": "Star-powered Miner…",
+   "owned": 1.2,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 844,
+   "name": "Star-powered Botanist…",
+   "femaleName": "Star-powered Botanist…",
+   "owned": 1.2,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 845,
+   "name": "Star-powered Fisher…",
+   "femaleName": "Star-powered Fisher…",
+   "owned": 1.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 846,
+   "name": "Rocket Scientist…",
+   "femaleName": "Rocket Scientist…",
+   "owned": 6.3,
+   "rarity": "Epic"
+  },
+  {
+   "id": 847,
+   "name": "…Of the Final Conflict",
+   "femaleName": "…Of the Final Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 848,
+   "name": "…Of the Endless Conflict",
+   "femaleName": "…Of the Endless Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 849,
+   "name": "…Of the Rising Conflict",
+   "femaleName": "…Of the Rising Conflict",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 850,
+   "name": "…Of the Final Conflict",
+   "femaleName": "…Of the Final Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 851,
+   "name": "…Of the Endless Conflict",
+   "femaleName": "…Of the Endless Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 852,
+   "name": "…Of the Rising Conflict",
+   "femaleName": "…Of the Rising Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 853,
+   "name": "…Of the Final Conflict",
+   "femaleName": "…Of the Final Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 854,
+   "name": "…Of the Endless Conflict",
+   "femaleName": "…Of the Endless Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 855,
+   "name": "…Of the Rising Conflict",
+   "femaleName": "…Of the Rising Conflict",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 856,
+   "name": "Trailblazer…",
+   "femaleName": "Trailblazer…",
+   "owned": 18.7,
+   "rarity": "Rare"
+  },
+  {
+   "id": 857,
+   "name": "Far-wanderer…",
+   "femaleName": "Far-wanderer…",
+   "owned": 9.0,
+   "rarity": "Epic"
+  },
+  {
+   "id": 858,
+   "name": "Sun-winged…",
+   "femaleName": "Sun-winged…",
+   "owned": 1.4,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 859,
+   "name": "South Sea Scourge…",
+   "femaleName": "South Sea Scourge…",
+   "owned": 0.6,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 860,
+   "name": "Paleoichthyologist…",
+   "femaleName": "Paleoichthyologist…",
+   "owned": 0.5,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 861,
+   "name": "Nautical Knockout…",
+   "femaleName": "Nautical Knockout…",
+   "owned": 0.5,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 862,
+   "name": "Globe-trotting Miner…",
+   "femaleName": "Globe-trotting Miner…",
+   "owned": 2.1,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 863,
+   "name": "Globe-trotting Botanist…",
+   "femaleName": "Globe-trotting Botanist…",
+   "owned": 2.0,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 864,
+   "name": "Globe-trotting Fisher…",
+   "femaleName": "Globe-trotting Fisher…",
+   "owned": 0.9,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 865,
+   "name": "Aunt Tii's Treasure…",
+   "femaleName": "Aunt Tii's Treasure…",
+   "owned": 7.4,
+   "rarity": "Epic"
+  },
+  {
+   "id": 866,
+   "name": "Taco Hero…",
+   "femaleName": "Taco Hero…",
+   "owned": 0.2,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 867,
+   "name": "Inescapable Encounter…",
+   "femaleName": "Inescapable Encounter…",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 868,
+   "name": "Writer of Fates…",
+   "femaleName": "Writer of Fates…",
+   "owned": 0.8,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 869,
+   "name": "Omniscient Obscurant…",
+   "femaleName": "Omniscient Obscurant…",
+   "owned": 0.4,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 870,
+   "name": "…Of the Two Towers",
+   "femaleName": "…Of the Two Towers",
+   "owned": 0.8,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 871,
+   "name": "…The Omnipotent",
+   "femaleName": "…The Omnipotent",
+   "owned": 0.2,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 872,
+   "name": "Phantom Salvation…",
+   "femaleName": "Phantom Salvation…",
+   "owned": 0.5,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 873,
+   "name": "Wearer of Many Hats…",
+   "femaleName": "Wearer of Many Hats…",
+   "owned": 1.8,
+   "rarity": "Legendary"
+  },
+  {
+   "id": 874,
+   "name": "Pirate's Displeasure…",
+   "femaleName": "Pirate's Displeasure…",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 875,
+   "name": "Protector of Pots…",
+   "femaleName": "Protector of Pots…",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 876,
+   "name": "Bun-believable…",
+   "femaleName": "Bun-believable…",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 877,
+   "name": "Dangerous Gamer…",
+   "femaleName": "Dangerous Gamer…",
+   "owned": 1.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 878,
+   "name": "Beast Kin…",
+   "femaleName": "Beast Kin…",
+   "owned": 0.7,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 879,
+   "name": "Vile Kin…",
+   "femaleName": "Vile Kin…",
+   "owned": 0.7,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 880,
+   "name": "Cloud Kin…",
+   "femaleName": "Cloud Kin…",
+   "owned": 0.4,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 881,
+   "name": "Seed Kin…",
+   "femaleName": "Seed Kin…",
+   "owned": 0.3,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 882,
+   "name": "Wave Kin…",
+   "femaleName": "Wave Kin…",
+   "owned": 0.4,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 883,
+   "name": "Scale Kin…",
+   "femaleName": "Scale Kin…",
+   "owned": 0.3,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 884,
+   "name": "Soul Kin…",
+   "femaleName": "Soul Kin…",
+   "owned": 0.3,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 885,
+   "name": "Ash Kin…",
+   "femaleName": "Ash Kin…",
+   "owned": 0.3,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 886,
+   "name": "Cruel Legend…",
+   "femaleName": "Cruel Legend…",
+   "owned": 0.9,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 887,
+   "name": "Magitype Magister…",
+   "femaleName": "Magitype Magister…",
+   "owned": 0.4,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 888,
+   "name": "King of the Crucible…",
+   "femaleName": "Queen of the Crucible…",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 889,
+   "name": "Knight of the Crucible…",
+   "femaleName": "Knight of the Crucible…",
+   "owned": 0.0,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 890,
+   "name": "…Of the Golden Scales",
+   "femaleName": "…Of the Golden Scales",
+   "owned": 0.4,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 891,
+   "name": "Master of the Menagerie…",
+   "femaleName": "Master of the Menagerie…",
+   "owned": 0.8,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 892,
+   "name": "…The Unbroken",
+   "femaleName": "…The Unbroken",
+   "owned": 0.1,
+   "rarity": "Ultimate"
+  },
+  {
+   "id": 893,
+   "name": "Angler Eternal…",
+   "femaleName": "Angler Eternal…",
+   "owned": 0.4,
+   "rarity": "Ultimate"
+  }
+ ]
+}
