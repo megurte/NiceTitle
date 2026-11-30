@@ -15,6 +15,15 @@ The plugin makes no network requests, and only you see the colors.
 
 Command: `/nicetitle` opens the settings.
 
+## Installation
+
+Until the plugin is in the official repository, add this custom repository in Dalamud
+(`/xlsettings` → Experimental → Custom Plugin Repositories), save, then install Nice Title from the plugin installer:
+
+```
+https://raw.githubusercontent.com/megurte/DalamudCustomRepos/main/NiceTitle.json
+```
+
 ## Updating the data
 
 ```
