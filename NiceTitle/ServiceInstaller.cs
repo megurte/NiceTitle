@@ -19,6 +19,8 @@ public class ServiceInstaller
         Service.AddDalamudService<IObjectTable>(pluginInterface);
         Service.AddDalamudService<INamePlateGui>(pluginInterface);
         Service.AddDalamudService<IAddonLifecycle>(pluginInterface);
+        Service.AddDalamudService<IFramework>(pluginInterface);
+        Service.AddDalamudService<IGameGui>(pluginInterface);
         Service.AddDalamudService<IPluginLog>(pluginInterface);
         Service.AddDalamudService<IChatGui>(pluginInterface);
         Service.AddDalamudService<ICommandManager>(pluginInterface);
